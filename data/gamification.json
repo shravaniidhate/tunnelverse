@@ -1,0 +1,60 @@
+{
+  "rules": {
+    "xp": {
+      "lessonStep": 5,
+      "lessonComplete": 20,
+      "scenarioComplete": 30,
+      "scenarioScoreBonusMax": 20,
+      "assessmentPass": 100
+    },
+    "levels": {
+      "xpPerLevel": 500,
+      "names": [
+        "Trainee",
+        "Driller",
+        "Shift lead",
+        "Tunnel master"
+      ]
+    },
+    "streak": {
+      "freeSkipsPerWeek": 1,
+      "utcOffsetMinutes": 330
+    },
+    "badges": {
+      "streakDays": 7,
+      "safetyFirstScenarios": 10
+    }
+  },
+  "badges": [
+    {
+      "id": "first-lesson",
+      "title": "First lesson",
+      "description": "Finished your first lesson."
+    },
+    {
+      "id": "first-scenario",
+      "title": "First scenario",
+      "description": "Finished your first scenario."
+    },
+    {
+      "id": "perfect-assessment",
+      "title": "Perfect assessment",
+      "description": "Scored 100% in a final assessment."
+    },
+    {
+      "id": "streak-7",
+      "title": "7-day streak",
+      "description": "Learned on 7 days in a row."
+    },
+    {
+      "id": "path-complete",
+      "title": "Path complete",
+      "description": "Finished every lesson in a path."
+    },
+    {
+      "id": "safety-first",
+      "title": "Safety first",
+      "description": "Finished 10 scenarios without a single unsafe choice."
+    }
+  ]
+}

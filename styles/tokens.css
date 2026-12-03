@@ -1,0 +1,23 @@
+/* ==========================================================================
+   TunnelVerse Design Tokens (Editable)
+   Modify colors, typography, spacing, and radii here to rebrand the app.
+   ========================================================================== */
+:root {
+  --font-sans: "Segoe UI Variable", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+
+  --color-bg: #080c11;
+  --color-surface: #0f151d;
+  --color-raised: #151e29;
+  --color-line: #233041;
+  --color-line-strong: #33445a;
+  --color-fg: #e8eef5;
+  --color-muted: #9aa8b8;
+
+  --color-accent: #f5a524;
+  --color-accent-strong: #ffb93d;
+  --color-ok: #3ccf91;
+  --color-warn: #f5a524;
+  --color-bad: #ff6b5e;
+  --color-info: #6aa8ff;
+}

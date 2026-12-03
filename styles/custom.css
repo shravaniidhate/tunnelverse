@@ -1,0 +1,195 @@
+/* ==========================================================================
+   TunnelVerse Custom Component & Studio Overrides (Editable)
+   Add custom classes, animations, or responsive tweaks here.
+   ========================================================================== */
+
+html {
+  scroll-behavior: smooth;
+  color-scheme: dark;
+}
+
+body {
+  min-height: 100dvh;
+  background: var(--color-bg);
+  color: var(--color-fg);
+  font-family: var(--font-sans);
+  margin: 0;
+}
+
+.tv-container {
+  width: 100%;
+  max-width: 72rem;
+  margin-inline: auto;
+  padding-inline: 1rem;
+}
+
+@media (min-width: 640px) {
+  .tv-container {
+    padding-inline: 1.5rem;
+  }
+}
+
+/* Editable input & form styling */
+.tv-input,
+.tv-select,
+.tv-textarea {
+  width: 100%;
+  border-radius: 0.75rem;
+  border: 1px solid var(--color-line-strong);
+  background: var(--color-bg);
+  color: var(--color-fg);
+  padding: 0.625rem 0.875rem;
+  font-size: 0.875rem;
+  line-height: 1.4;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.tv-input:focus,
+.tv-select:focus,
+.tv-textarea:focus {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 1px;
+  border-color: var(--color-accent);
+}
+
+.tv-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 0.75rem;
+  background: var(--color-accent);
+  color: var(--color-bg);
+  font-weight: 600;
+  font-size: 0.875rem;
+  padding: 0.625rem 1.125rem;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.15s ease, transform 0.1s ease;
+}
+
+.tv-btn-primary:hover:not(:disabled) {
+  background: var(--color-accent-strong);
+}
+
+.tv-btn-primary:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.tv-btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 0.75rem;
+  background: transparent;
+  color: var(--color-fg);
+  font-weight: 500;
+  font-size: 0.875rem;
+  padding: 0.55rem 1rem;
+  border: 1px solid var(--color-line-strong);
+  cursor: pointer;
+  transition: border-color 0.15s ease, color 0.15s ease, background-color 0.15s ease;
+}
+
+.tv-btn-secondary:hover:not(:disabled) {
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+}
+
+.tv-card {
+  border-radius: 1rem;
+  border: 1px solid var(--color-line);
+  background: var(--color-surface);
+  padding: 1.25rem;
+}
+
+.tv-table-wrap {
+  overflow-x: auto;
+  border-radius: 1rem;
+  border: 1px solid var(--color-line);
+  background: var(--color-surface);
+}
+
+.tv-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 0.875rem;
+}
+
+.tv-table th {
+  padding: 0.75rem 1rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-muted);
+  border-bottom: 1px solid var(--color-line);
+  white-space: nowrap;
+}
+
+.tv-table td {
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid rgba(35, 48, 65, 0.65);
+  vertical-align: middle;
+}
+
+.tv-table tr:last-child td {
+  border-bottom: none;
+}
+
+/* Tunnel SVG landing poster animations */
+@keyframes tunnel-pulse {
+  0%, 100% { stroke-opacity: 0.28; }
+  50% { stroke-opacity: 0.85; }
+}
+.tunnel-rib {
+  animation: tunnel-pulse 4s ease-in-out infinite;
+}
+
+@keyframes headlamp {
+  0%, 100% { transform: rotate(-6deg); opacity: 0.55; }
+  50% { transform: rotate(6deg); opacity: 0.85; }
+}
+.headlamp {
+  transform-origin: 200px 150px;
+  animation: headlamp 9s ease-in-out infinite;
+}
+
+/* Modal backdrop */
+.tv-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  background: rgba(4, 7, 10, 0.78);
+  backdrop-filter: blur(6px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.tv-modal {
+  width: 100%;
+  max-width: 44rem;
+  max-height: 90dvh;
+  overflow-y: auto;
+  border-radius: 1.25rem;
+  border: 1px solid var(--color-line-strong);
+  background: var(--color-surface);
+  padding: 1.5rem;
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.65);
+}
+
+/* Print support for certificates */
+@media print {
+  header, footer, .no-print {
+    display: none !important;
+  }
+  body {
+    background: #fff !important;
+    color: #000 !important;
+  }
+}

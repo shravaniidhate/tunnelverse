@@ -1,0 +1,635 @@
+{
+  "orgIds": {
+    "contractor": "demo-org-contractor",
+    "university": "demo-org-university",
+    "internal": "demo-org-internal"
+  },
+  "teams": [
+    {
+      "id": "demo-team-crew-a",
+      "org": "contractor",
+      "name": "Heading crew A",
+      "kind": "team"
+    },
+    {
+      "id": "demo-team-engineers",
+      "org": "contractor",
+      "name": "Site engineers",
+      "kind": "team"
+    },
+    {
+      "id": "demo-team-crew-b",
+      "org": "contractor",
+      "name": "Heading crew B",
+      "kind": "team"
+    },
+    {
+      "id": "demo-class-2026",
+      "org": "university",
+      "name": "Tunnelling elective 2026",
+      "kind": "class"
+    }
+  ],
+  "projects": [
+    {
+      "id": "demo-project-metro",
+      "org": "contractor",
+      "name": "[PLACEHOLDER] Metro tunnel package"
+    }
+  ],
+  "users": [
+    {
+      "id": "demo-ravi",
+      "org": "contractor",
+      "name": "Ravi Kumar",
+      "email": "ravi@demo-contractor.example",
+      "phone": "+919800000001",
+      "roles": [
+        "learner"
+      ],
+      "jobTitle": "Jumbo operator",
+      "employeeId": "DC-1042",
+      "teams": [
+        {
+          "id": "demo-team-crew-a"
+        }
+      ],
+      "projects": [
+        "demo-project-metro"
+      ]
+    },
+    {
+      "id": "demo-sunil",
+      "org": "contractor",
+      "name": "Sunil Yadav",
+      "email": "sunil@demo-contractor.example",
+      "phone": "+919800000002",
+      "roles": [
+        "learner"
+      ],
+      "jobTitle": "Jumbo operator",
+      "employeeId": "DC-1057",
+      "teams": [
+        {
+          "id": "demo-team-crew-a"
+        }
+      ],
+      "projects": [
+        "demo-project-metro"
+      ]
+    },
+    {
+      "id": "demo-priya",
+      "org": "contractor",
+      "name": "Priya Nair",
+      "email": "priya@demo-contractor.example",
+      "phone": "+919800000004",
+      "roles": [
+        "learner"
+      ],
+      "jobTitle": "Site engineer",
+      "employeeId": "DC-2011",
+      "teams": [
+        {
+          "id": "demo-team-engineers"
+        }
+      ],
+      "projects": [
+        "demo-project-metro"
+      ]
+    },
+    {
+      "id": "demo-arjun",
+      "org": "contractor",
+      "name": "Arjun Singh",
+      "email": "arjun@demo-contractor.example",
+      "phone": "+919800000003",
+      "roles": [
+        "learner",
+        "manager"
+      ],
+      "jobTitle": "Shift supervisor",
+      "employeeId": "DC-0730",
+      "teams": [
+        {
+          "id": "demo-team-crew-a",
+          "manager": true
+        },
+        {
+          "id": "demo-team-crew-b",
+          "manager": true
+        }
+      ],
+      "projects": [
+        "demo-project-metro"
+      ]
+    },
+    {
+      "id": "demo-meera",
+      "org": "contractor",
+      "name": "Meera Iyer",
+      "email": "meera@demo-contractor.example",
+      "phone": "+919800000005",
+      "roles": [
+        "learner",
+        "org_admin"
+      ],
+      "jobTitle": "Training head"
+    },
+    {
+      "id": "demo-rao",
+      "org": "university",
+      "name": "Dr S. Rao",
+      "email": "rao@demo-university.example",
+      "phone": "+919800000006",
+      "roles": [
+        "faculty"
+      ],
+      "jobTitle": "Faculty, geotechnical engineering",
+      "teams": [
+        {
+          "id": "demo-class-2026",
+          "manager": true
+        }
+      ]
+    },
+    {
+      "id": "demo-anjali",
+      "org": "university",
+      "name": "Anjali Menon",
+      "email": "anjali@demo-university.example",
+      "phone": "+919800000007",
+      "roles": [
+        "learner"
+      ],
+      "jobTitle": "Civil engineering student",
+      "teams": [
+        {
+          "id": "demo-class-2026"
+        }
+      ]
+    },
+    {
+      "id": "demo-kavita",
+      "org": "university",
+      "name": "Kavita Desai",
+      "email": "kavita@demo-university.example",
+      "phone": "+919800000008",
+      "roles": [
+        "org_admin"
+      ],
+      "jobTitle": "Training and placement officer"
+    },
+    {
+      "id": "demo-editor",
+      "org": "internal",
+      "name": "Neha Joshi",
+      "email": "editor@tunnelverse.example",
+      "phone": "+919800000009",
+      "roles": [
+        "content_editor"
+      ],
+      "jobTitle": "Content engineer"
+    },
+    {
+      "id": "demo-reviewer",
+      "org": "internal",
+      "name": "Vikram Shah",
+      "email": "reviewer@tunnelverse.example",
+      "phone": "+919800000010",
+      "roles": [
+        "reviewer"
+      ],
+      "jobTitle": "Tunnelling expert (reviewer)"
+    },
+    {
+      "id": "demo-super",
+      "org": "internal",
+      "name": "Support admin",
+      "email": "admin@tunnelverse.example",
+      "phone": "+919800000011",
+      "roles": [
+        "super_admin"
+      ],
+      "jobTitle": "Platform administrator"
+    }
+  ],
+  "learning": [
+    {
+      "userId": "demo-ravi",
+      "pathId": "jumbo-operator",
+      "dueInDays": 21,
+      "lessonsDone": 7
+    },
+    {
+      "userId": "demo-sunil",
+      "pathId": "jumbo-operator",
+      "dueInDays": 21,
+      "lessonsDone": 1
+    },
+    {
+      "userId": "demo-priya",
+      "pathId": "site-engineer-drill-and-blast",
+      "dueInDays": 30,
+      "lessonsDone": 3
+    },
+    {
+      "userId": "demo-arjun",
+      "pathId": "shift-supervisor",
+      "dueInDays": 30,
+      "lessonsDone": 0
+    },
+    {
+      "userId": "demo-anjali",
+      "pathId": "student-foundations",
+      "lessonsDone": 999,
+      "passed": true,
+      "score": 88
+    }
+  ],
+  "crew": [
+    {
+      "pathId": "jumbo-operator",
+      "profile": [
+        99,
+        true,
+        -10,
+        86
+      ],
+      "id": "crew-01",
+      "teamId": "demo-team-crew-a",
+      "employeeId": "DC-3000",
+      "name": "Manoj Tiwari",
+      "jobTitle": "Jumbo operator",
+      "email": "manoj.tiwari@demo-contractor.example"
+    },
+    {
+      "pathId": "jumbo-operator",
+      "profile": [
+        30,
+        false,
+        -3,
+        0
+      ],
+      "id": "crew-02",
+      "teamId": "demo-team-crew-b",
+      "employeeId": "DC-3001",
+      "name": "Abdul Rahman",
+      "jobTitle": "Jumbo operator",
+      "email": "abdul.rahman@demo-contractor.example"
+    },
+    {
+      "pathId": "jumbo-operator",
+      "profile": [
+        0,
+        false,
+        -2,
+        0
+      ],
+      "id": "crew-03",
+      "teamId": "demo-team-crew-a",
+      "employeeId": "DC-3002",
+      "name": "Gurpreet Singh",
+      "jobTitle": "Jumbo operator",
+      "email": "gurpreet.singh@demo-contractor.example"
+    },
+    {
+      "pathId": "jumbo-operator",
+      "profile": [
+        12,
+        false,
+        10,
+        0
+      ],
+      "id": "crew-04",
+      "teamId": "demo-team-crew-b",
+      "employeeId": "DC-3003",
+      "name": "Ramesh Naik",
+      "jobTitle": "Jumbo operator",
+      "email": "ramesh.naik@demo-contractor.example"
+    },
+    {
+      "pathId": "jumbo-operator",
+      "profile": [
+        0,
+        false,
+        14,
+        0
+      ],
+      "id": "crew-05",
+      "teamId": "demo-team-crew-a",
+      "employeeId": "DC-3004",
+      "name": "Suresh Babu",
+      "jobTitle": "Jumbo operator",
+      "email": "suresh.babu@demo-contractor.example"
+    },
+    {
+      "pathId": "jumbo-operator",
+      "profile": [
+        99,
+        true,
+        5,
+        78
+      ],
+      "id": "crew-06",
+      "teamId": "demo-team-crew-b",
+      "employeeId": "DC-3005",
+      "name": "Vijay Rawat",
+      "jobTitle": "Jumbo operator",
+      "email": "vijay.rawat@demo-contractor.example"
+    },
+    {
+      "pathId": "jumbo-operator",
+      "profile": [
+        45,
+        false,
+        4,
+        0
+      ],
+      "id": "crew-07",
+      "teamId": "demo-team-crew-a",
+      "employeeId": "DC-3006",
+      "name": "Imran Shaikh",
+      "jobTitle": "Jumbo operator",
+      "email": "imran.shaikh@demo-contractor.example"
+    },
+    {
+      "pathId": "jumbo-operator",
+      "profile": [
+        5,
+        false,
+        -1,
+        0
+      ],
+      "id": "crew-08",
+      "teamId": "demo-team-crew-b",
+      "employeeId": "DC-3007",
+      "name": "Prakash Yadav",
+      "jobTitle": "Jumbo operator",
+      "email": "prakash.yadav@demo-contractor.example"
+    },
+    {
+      "pathId": "jumbo-operator",
+      "profile": [
+        20,
+        false,
+        21,
+        0
+      ],
+      "id": "crew-09",
+      "teamId": "demo-team-crew-a",
+      "employeeId": "DC-3008",
+      "name": "Dinesh Gowda",
+      "jobTitle": "Jumbo operator",
+      "email": "dinesh.gowda@demo-contractor.example"
+    },
+    {
+      "pathId": "jumbo-operator",
+      "profile": [
+        99,
+        true,
+        20,
+        92
+      ],
+      "id": "crew-10",
+      "teamId": "demo-team-crew-b",
+      "employeeId": "DC-3009",
+      "name": "Santosh Kale",
+      "jobTitle": "Jumbo operator",
+      "email": "santosh.kale@demo-contractor.example"
+    },
+    {
+      "pathId": "jumbo-operator",
+      "profile": [
+        8,
+        false,
+        3,
+        0
+      ],
+      "id": "crew-11",
+      "teamId": "demo-team-crew-a",
+      "employeeId": "DC-3010",
+      "name": "Harish Negi",
+      "jobTitle": "Jumbo operator",
+      "email": "harish.negi@demo-contractor.example"
+    },
+    {
+      "pathId": "jumbo-operator",
+      "profile": [
+        0,
+        false,
+        25,
+        0
+      ],
+      "id": "crew-12",
+      "teamId": "demo-team-crew-b",
+      "employeeId": "DC-3011",
+      "name": "Mohan Das",
+      "jobTitle": "Jumbo operator",
+      "email": "mohan.das@demo-contractor.example"
+    },
+    {
+      "pathId": "jumbo-operator",
+      "profile": [
+        99,
+        true,
+        -4,
+        74
+      ],
+      "id": "crew-13",
+      "teamId": "demo-team-crew-a",
+      "employeeId": "DC-3012",
+      "name": "Rajesh Bhatt",
+      "jobTitle": "Jumbo operator",
+      "email": "rajesh.bhatt@demo-contractor.example"
+    },
+    {
+      "pathId": "jumbo-operator",
+      "profile": [
+        36,
+        false,
+        12,
+        0
+      ],
+      "id": "crew-14",
+      "teamId": "demo-team-crew-b",
+      "employeeId": "DC-3013",
+      "name": "Anil Murmu",
+      "jobTitle": "Jumbo operator",
+      "email": "anil.murmu@demo-contractor.example"
+    },
+    {
+      "pathId": "jumbo-operator",
+      "profile": [
+        2,
+        false,
+        9,
+        0
+      ],
+      "id": "crew-15",
+      "teamId": "demo-team-crew-a",
+      "employeeId": "DC-3014",
+      "name": "Kishore Reddy",
+      "jobTitle": "Jumbo operator",
+      "email": "kishore.reddy@demo-contractor.example"
+    },
+    {
+      "pathId": "jumbo-operator",
+      "profile": [
+        50,
+        false,
+        -6,
+        0
+      ],
+      "id": "crew-16",
+      "teamId": "demo-team-crew-b",
+      "employeeId": "DC-3015",
+      "name": "Sanjay Thapa",
+      "jobTitle": "Jumbo operator",
+      "email": "sanjay.thapa@demo-contractor.example"
+    },
+    {
+      "pathId": "site-engineer-drill-and-blast",
+      "profile": [
+        99,
+        true,
+        15,
+        88
+      ],
+      "id": "crew-17",
+      "teamId": "demo-team-engineers",
+      "employeeId": "DC-3016",
+      "name": "Deepa Kulkarni",
+      "jobTitle": "Site engineer",
+      "email": "deepa.kulkarni@demo-contractor.example"
+    },
+    {
+      "pathId": "site-engineer-drill-and-blast",
+      "profile": [
+        14,
+        false,
+        18,
+        0
+      ],
+      "id": "crew-18",
+      "teamId": "demo-team-engineers",
+      "employeeId": "DC-3017",
+      "name": "Farhan Qureshi",
+      "jobTitle": "Site engineer",
+      "email": "farhan.qureshi@demo-contractor.example"
+    },
+    {
+      "pathId": "site-engineer-drill-and-blast",
+      "profile": [
+        0,
+        false,
+        -5,
+        0
+      ],
+      "id": "crew-19",
+      "teamId": "demo-team-engineers",
+      "employeeId": "DC-3018",
+      "name": "Lakshmi Iyer",
+      "jobTitle": "Site engineer",
+      "email": "lakshmi.iyer@demo-contractor.example"
+    },
+    {
+      "pathId": "site-engineer-drill-and-blast",
+      "profile": [
+        24,
+        false,
+        6,
+        0
+      ],
+      "id": "crew-20",
+      "teamId": "demo-team-engineers",
+      "employeeId": "DC-3019",
+      "name": "Rohit Chauhan",
+      "jobTitle": "Site engineer",
+      "email": "rohit.chauhan@demo-contractor.example"
+    },
+    {
+      "pathId": "shift-supervisor",
+      "profile": [
+        99,
+        true,
+        10,
+        81
+      ],
+      "id": "crew-21",
+      "teamId": "demo-team-crew-a",
+      "employeeId": "DC-3020",
+      "name": "Kiran Patil",
+      "jobTitle": "Shift supervisor",
+      "email": "kiran.patil@demo-contractor.example"
+    },
+    {
+      "pathId": "shift-supervisor",
+      "profile": [
+        10,
+        false,
+        2,
+        0
+      ],
+      "id": "crew-22",
+      "teamId": "demo-team-crew-b",
+      "employeeId": "DC-3021",
+      "name": "Naveen Joshi",
+      "jobTitle": "Shift supervisor",
+      "email": "naveen.joshi@demo-contractor.example"
+    },
+    {
+      "pathId": "jumbo-operator",
+      "profile": [
+        40,
+        false,
+        30,
+        0
+      ],
+      "id": "crew-23",
+      "teamId": "demo-team-crew-a",
+      "employeeId": "DC-3022",
+      "name": "Pooja Sharma",
+      "jobTitle": "Jumbo operator",
+      "email": "pooja.sharma@demo-contractor.example"
+    },
+    {
+      "pathId": "jumbo-operator",
+      "profile": [
+        0,
+        false,
+        7,
+        0
+      ],
+      "id": "crew-24",
+      "teamId": "demo-team-crew-b",
+      "employeeId": "DC-3023",
+      "name": "Ajay Mehta",
+      "jobTitle": "Jumbo operator",
+      "email": "ajay.mehta@demo-contractor.example"
+    }
+  ],
+  "activeDays": {
+    "demo-ravi": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "demo-sunil": [
+      1,
+      2
+    ],
+    "demo-priya": [
+      1,
+      3,
+      4
+    ],
+    "demo-anjali": [
+      2,
+      3
+    ]
+  }
+}

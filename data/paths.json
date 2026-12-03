@@ -1,0 +1,308 @@
+[
+  {
+    "id": "jumbo-operator",
+    "title": "Jumbo operator",
+    "audience": "operator",
+    "description": "Aligned to the SCMS Jumbo Drill Operator qualification (S1): MIN/N1208 → pre-start checks; MIN/N1209 → parts and controls, setting up, drill pattern, drilling, working with the crew; MIN/N1210 → maintenance and troubleshooting; MIN/N1702 → the safety modules (adapted to civil tunnelling with S6, S7, S10, S12).",
+    "modules": [
+      {
+        "moduleId": "core-site-induction",
+        "requires": []
+      },
+      {
+        "moduleId": "core-how-tunnels-are-built",
+        "requires": [
+          "core-site-induction"
+        ]
+      },
+      {
+        "moduleId": "op-jumbo-parts-and-controls",
+        "requires": [
+          "core-site-induction"
+        ]
+      },
+      {
+        "moduleId": "op-prestart-checks",
+        "requires": [
+          "core-site-induction"
+        ]
+      },
+      {
+        "moduleId": "op-setup-at-the-face",
+        "requires": [
+          "core-site-induction"
+        ]
+      },
+      {
+        "moduleId": "op-reading-a-drill-pattern",
+        "requires": [
+          "core-site-induction"
+        ]
+      },
+      {
+        "moduleId": "op-drilling-the-round",
+        "requires": [
+          "core-site-induction"
+        ]
+      },
+      {
+        "moduleId": "op-maintenance-and-troubleshooting",
+        "requires": [
+          "core-site-induction"
+        ]
+      },
+      {
+        "moduleId": "op-working-with-others",
+        "requires": [
+          "core-site-induction"
+        ]
+      },
+      {
+        "moduleId": "core-groundwater",
+        "requires": [
+          "core-site-induction"
+        ]
+      },
+      {
+        "moduleId": "core-ventilation",
+        "requires": [
+          "core-site-induction"
+        ]
+      },
+      {
+        "moduleId": "core-emergency-response",
+        "requires": [
+          "core-site-induction"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "site-engineer-drill-and-blast",
+    "title": "Site engineer (drill and blast)",
+    "audience": "site engineer",
+    "description": "Built from L&T EduTech Tunnel Construction Practices (S14), ITA-CET conventional tunnelling and sprayed-concrete courses (S13), the UK Level 3 drilling-and-blasting endorsement (S4), EFNARC sprayed concrete (S17) and the Indian standards IS 15026 / IS 5878 / IS 4756 (S7–S9).",
+    "modules": [
+      {
+        "moduleId": "core-site-induction",
+        "requires": []
+      },
+      {
+        "moduleId": "se-safety-and-risk",
+        "requires": [
+          "core-site-induction"
+        ]
+      },
+      {
+        "moduleId": "core-how-tunnels-are-built",
+        "requires": [
+          "core-site-induction"
+        ]
+      },
+      {
+        "moduleId": "se-geology-and-rock-mass",
+        "requires": [
+          "core-site-induction"
+        ]
+      },
+      {
+        "moduleId": "se-drill-pattern-design",
+        "requires": [
+          "core-site-induction"
+        ]
+      },
+      {
+        "moduleId": "se-charging-and-blasting",
+        "requires": [
+          "core-site-induction"
+        ]
+      },
+      {
+        "moduleId": "se-excavation-cycle",
+        "requires": [
+          "core-site-induction"
+        ]
+      },
+      {
+        "moduleId": "se-bolting-and-shotcrete",
+        "requires": [
+          "core-site-induction"
+        ]
+      },
+      {
+        "moduleId": "se-natm-sequential-excavation",
+        "requires": [
+          "core-site-induction"
+        ]
+      },
+      {
+        "moduleId": "se-monitoring",
+        "requires": [
+          "core-site-induction"
+        ]
+      },
+      {
+        "moduleId": "core-groundwater",
+        "requires": [
+          "core-site-induction"
+        ]
+      },
+      {
+        "moduleId": "core-ventilation",
+        "requires": [
+          "core-site-induction"
+        ]
+      },
+      {
+        "moduleId": "core-emergency-response",
+        "requires": [
+          "core-site-induction"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "shift-supervisor",
+    "title": "Shift supervisor",
+    "audience": "supervisor",
+    "description": "Aligned to the SCMS Mining Mate/Sirdar qualification (S2) — the progression from Jumbo Drill Operator: MIN/N1211 → supervising people, shift handover, excavation and support, equipment and services; MIN/N1212 → safety inspections and accidents; MIN/N1213 → supervising blasting. Duties mapped from DGMS mine rules to civil tunnelling (S6, S10).",
+    "modules": [
+      {
+        "moduleId": "core-site-induction",
+        "requires": []
+      },
+      {
+        "moduleId": "core-how-tunnels-are-built",
+        "requires": [
+          "core-site-induction"
+        ]
+      },
+      {
+        "moduleId": "sv-supervising-the-crew",
+        "requires": [
+          "core-site-induction"
+        ]
+      },
+      {
+        "moduleId": "sv-shift-handover",
+        "requires": [
+          "core-site-induction"
+        ]
+      },
+      {
+        "moduleId": "se-excavation-cycle",
+        "requires": [
+          "core-site-induction"
+        ]
+      },
+      {
+        "moduleId": "sv-overseeing-excavation-and-support",
+        "requires": [
+          "core-site-induction"
+        ]
+      },
+      {
+        "moduleId": "sv-equipment-and-services",
+        "requires": [
+          "core-site-induction"
+        ]
+      },
+      {
+        "moduleId": "sv-safety-inspections",
+        "requires": [
+          "core-site-induction"
+        ]
+      },
+      {
+        "moduleId": "sv-supervising-blasting",
+        "requires": [
+          "core-site-induction"
+        ]
+      },
+      {
+        "moduleId": "sv-incidents-and-accidents",
+        "requires": [
+          "core-site-induction"
+        ]
+      },
+      {
+        "moduleId": "core-groundwater",
+        "requires": [
+          "core-site-induction"
+        ]
+      },
+      {
+        "moduleId": "core-ventilation",
+        "requires": [
+          "core-site-induction"
+        ]
+      },
+      {
+        "moduleId": "core-emergency-response",
+        "requires": [
+          "core-site-induction"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "student-foundations",
+    "title": "Student foundations",
+    "audience": "student",
+    "description": "Built from L&T EduTech (S14), Amrita 23CIE474 Deep Excavation and Tunnels (S15) and the BME tunnelling subject (S16), with ITA-CET (S13) and IS 15026 (S8).",
+    "modules": [
+      {
+        "moduleId": "st-tunnels-introduction",
+        "requires": []
+      },
+      {
+        "moduleId": "core-how-tunnels-are-built",
+        "requires": [
+          "st-tunnels-introduction"
+        ]
+      },
+      {
+        "moduleId": "se-geology-and-rock-mass",
+        "requires": [
+          "st-tunnels-introduction"
+        ]
+      },
+      {
+        "moduleId": "se-natm-sequential-excavation",
+        "requires": [
+          "st-tunnels-introduction"
+        ]
+      },
+      {
+        "moduleId": "se-bolting-and-shotcrete",
+        "requires": [
+          "st-tunnels-introduction"
+        ]
+      },
+      {
+        "moduleId": "st-tbm-tunnelling",
+        "requires": [
+          "st-tunnels-introduction"
+        ]
+      },
+      {
+        "moduleId": "se-monitoring",
+        "requires": [
+          "st-tunnels-introduction"
+        ]
+      },
+      {
+        "moduleId": "st-support-design-intro",
+        "requires": [
+          "st-tunnels-introduction"
+        ]
+      },
+      {
+        "moduleId": "core-groundwater",
+        "requires": [
+          "st-tunnels-introduction"
+        ]
+      }
+    ]
+  }
+]

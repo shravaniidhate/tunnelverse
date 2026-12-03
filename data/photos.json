@@ -1,0 +1,1392 @@
+[
+  {
+    "id": "tbm-cutterhead-breakthrough",
+    "commonsTitle": "File:SAS 7631 (6173506186).jpg",
+    "title": "TBM cutterhead at breakthrough",
+    "caption": "The cutterhead of a tunnel boring machine after it broke through into the Lexington Av-63 St station cavern, Second Avenue Subway, New York (2011). The steel disc cutters on its face do the cutting.",
+    "alt": "The round steel face of a tunnel boring machine, studded with disc cutters, exposed in a rock cavern.",
+    "kind": "machine",
+    "modules": [
+      "st-tbm-tunnelling"
+    ],
+    "models": [
+      "tbm-epb"
+    ],
+    "author": "Metropolitan Transportation Authority of the State of New York",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:SAS_7631_(6173506186).jpg",
+    "width": 1280,
+    "height": 850
+  },
+  {
+    "id": "tbm-disc-cutters-crew",
+    "commonsTitle": "File:SAS 7610 (6172976061).jpg",
+    "title": "Crew at a TBM cutterhead",
+    "caption": "Workers at the cutterhead of the Second Avenue Subway tunnel boring machine after breakthrough (New York, 2011). Disc cutters wear, and are inspected and changed regularly.",
+    "alt": "Workers in hard hats standing among the disc cutters on the face of a tunnel boring machine.",
+    "kind": "machine",
+    "modules": [
+      "st-tbm-tunnelling",
+      "op-maintenance-and-troubleshooting"
+    ],
+    "models": [
+      "tbm-epb"
+    ],
+    "author": "Metropolitan Transportation Authority of the State of New York",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:SAS_7610_(6172976061).jpg",
+    "width": 1280,
+    "height": 850
+  },
+  {
+    "id": "tbm-cutterhead-water-spray",
+    "commonsTitle": "File:SAS 6614 (6172980383).jpg",
+    "title": "Water spray on a cutterhead",
+    "caption": "A worker sprays water at the cutterhead after the Second Avenue Subway breakthrough (New York, 2011). Water keeps dust down wherever rock is cut.",
+    "alt": "A worker in an orange vest and hard hat sprays a jet of water at the disc cutters of a tunnel boring machine.",
+    "kind": "process",
+    "modules": [
+      "st-tbm-tunnelling",
+      "core-ventilation"
+    ],
+    "models": [
+      "tbm-epb"
+    ],
+    "author": "Metropolitan Transportation Authority of the State of New York",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:SAS_6614_(6172980383).jpg",
+    "width": 1280,
+    "height": 850
+  },
+  {
+    "id": "breakthrough-dust",
+    "commonsTitle": "File:SAS 6916 (6172983361).jpg",
+    "title": "Dust at a breakthrough",
+    "caption": "Workers in dust and mist at the Second Avenue Subway breakthrough (New York, 2011). Dust from cutting rock is a health hazard; ventilation and water control it.",
+    "alt": "Workers in hard hats seen through thick dust and mist in a tunnel.",
+    "kind": "safety",
+    "modules": [
+      "core-ventilation",
+      "core-site-induction"
+    ],
+    "models": [],
+    "author": "Metropolitan Transportation Authority of the State of New York",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:SAS_6916_(6172983361).jpg",
+    "width": 1280,
+    "height": 850
+  },
+  {
+    "id": "tbm-shield-launch-pit",
+    "commonsTitle": "File:Sound Transit TBM Brenda Cutterhead (5820793870).jpg",
+    "title": "TBM shield in its launch pit",
+    "caption": "The shield of a tunnel boring machine in its launch pit before the drive, Sound Transit, Seattle.",
+    "alt": "A long cylindrical machine shield with a cutterhead at one end, lying in a deep excavated pit.",
+    "kind": "machine",
+    "modules": [
+      "st-tbm-tunnelling"
+    ],
+    "models": [
+      "tbm-epb"
+    ],
+    "author": "Atomic Taco from Seattle, WA, USA",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sound_Transit_TBM_Brenda_Cutterhead_(5820793870).jpg",
+    "width": 1280,
+    "height": 854
+  },
+  {
+    "id": "tbm-cutterhead-and-mucking-system",
+    "commonsTitle": "File:ST U-Link TBM Cutterhead and dirt removal system (5500766927).jpg",
+    "title": "TBM cutterhead and muck removal",
+    "caption": "A tunnel boring machine in its workshop: the cutterhead, and behind it the system that carries excavated material away (Sound Transit U-Link, Seattle).",
+    "alt": "A large tunnel boring machine in a workshop, with its cutterhead and machinery visible, and workers in hard hats in front.",
+    "kind": "machine",
+    "modules": [
+      "st-tbm-tunnelling"
+    ],
+    "models": [
+      "tbm-epb"
+    ],
+    "author": "Atomic Taco from Seattle, WA, USA",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:ST_U-Link_TBM_Cutterhead_and_dirt_removal_system_(5500766927).jpg",
+    "width": 1280,
+    "height": 854
+  },
+  {
+    "id": "tbm-cutterhead-workshop",
+    "commonsTitle": "File:ST U-Link TBM Cutterhead (5500764795).jpg",
+    "title": "TBM cutterhead in the workshop",
+    "caption": "A tunnel boring machine cutterhead before assembly (Sound Transit U-Link, Seattle). The openings let excavated ground pass into the machine.",
+    "alt": "A large turquoise and blue circular cutterhead with cutting tools and openings, standing in a workshop.",
+    "kind": "machine",
+    "modules": [
+      "st-tbm-tunnelling"
+    ],
+    "models": [
+      "tbm-epb"
+    ],
+    "author": "Atomic Taco from Seattle, WA, USA",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:ST_U-Link_TBM_Cutterhead_(5500764795).jpg",
+    "width": 1280,
+    "height": 854
+  },
+  {
+    "id": "tbm-cutterhead-lowered-shaft",
+    "commonsTitle": "File:Sydney Metro - Barangaroo - TBM Kathleen Cutterhead - Flickr - john cowper.jpg",
+    "title": "Cutterhead lowered into a shaft",
+    "caption": "The cutterhead of TBM Kathleen being lowered into the shaft at Barangaroo for assembly, Sydney Metro.",
+    "alt": "A huge circular cutterhead hangs from a crane inside a rock cavern while two workers watch.",
+    "kind": "machine",
+    "modules": [
+      "st-tbm-tunnelling"
+    ],
+    "models": [
+      "tbm-epb"
+    ],
+    "author": "John Cowper from Sydney, Australia",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sydney_Metro_-_Barangaroo_-_TBM_Kathleen_Cutterhead_-_Flickr_-_john_cowper.jpg",
+    "width": 1280,
+    "height": 854
+  },
+  {
+    "id": "tbm-backup-interior",
+    "commonsTitle": "File:Gotthard Tunnel.jpg",
+    "title": "Inside a tunnel boring machine",
+    "caption": "Inside the back-up of a tunnel boring machine, Gotthard tunnel: walkways, stairs and equipment that follow the cutterhead through the tunnel.",
+    "alt": "The interior of a tunnel boring machine with metal walkways, stairs and railings along a circular tube.",
+    "kind": "machine",
+    "modules": [
+      "st-tbm-tunnelling",
+      "sv-equipment-and-services"
+    ],
+    "models": [
+      "tbm-epb"
+    ],
+    "author": "Silvan Merki",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gotthard_Tunnel.jpg",
+    "width": 1280,
+    "height": 720
+  },
+  {
+    "id": "tbm-cutterhead-crossrail",
+    "commonsTitle": "File:Greenwich Crossrail TBM Tunnel Boring Machines Large.jpg",
+    "title": "Crossrail TBM cutterhead",
+    "caption": "The cutterhead of a Crossrail tunnel boring machine at Greenwich, London, with people beside it for scale.",
+    "alt": "A large brown circular cutterhead with people standing in front of it.",
+    "kind": "machine",
+    "modules": [
+      "st-tbm-tunnelling"
+    ],
+    "models": [
+      "tbm-epb"
+    ],
+    "author": "DarkestElephant",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Greenwich_Crossrail_TBM_Tunnel_Boring_Machines_Large.jpg",
+    "width": 1280,
+    "height": 960
+  },
+  {
+    "id": "tbm-cutting-shield-ceremony",
+    "commonsTitle": "File:Finne Tunnel Shield Ceremony 1.jpg",
+    "title": "A cutting shield unveiled",
+    "caption": "The cutting shield of the tunnel boring machine for the Finne Tunnel (Germany) is revealed at a ceremony before the drive.",
+    "alt": "A large circular cutting wheel hangs above a crowd of people in hard hats and orange jackets.",
+    "kind": "machine",
+    "modules": [
+      "st-tbm-tunnelling",
+      "st-tunnels-introduction"
+    ],
+    "models": [
+      "tbm-epb"
+    ],
+    "author": "Bigbug21",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Finne_Tunnel_Shield_Ceremony_1.jpg",
+    "width": 1280,
+    "height": 854
+  },
+  {
+    "id": "tbm-hard-rock-1980s",
+    "commonsTitle": "File:Mt. St. Helens tunnel boring machine - USACE-p15141coll5-16946.jpeg",
+    "title": "Hard-rock TBM at a portal",
+    "caption": "A Robbins hard-rock tunnel boring machine used for a drainage tunnel at Mount St. Helens (US Army Corps of Engineers, 1980s).",
+    "alt": "A black and white photo of a long tunnel boring machine with a round cutterhead at a hillside site.",
+    "kind": "machine",
+    "modules": [
+      "st-tbm-tunnelling",
+      "st-tunnels-introduction"
+    ],
+    "models": [
+      "tbm-epb"
+    ],
+    "author": "United States. Army. Corps of Engineers. Portland District",
+    "licence": "Public domain",
+    "licenceUrl": null,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mt._St._Helens_tunnel_boring_machine_-_USACE-p15141coll5-16946.jpeg",
+    "width": 1280,
+    "height": 1264
+  },
+  {
+    "id": "tbm-part-transport",
+    "commonsTitle": "File:Nord-Süd-Stadtbahn Köln - Teil einer Schildvortriebsmaschine.jpg",
+    "title": "TBM part on a transporter",
+    "caption": "Part of a tunnel boring machine on a low-loader truck after its drive under Cologne (Nord-Süd Stadtbahn).",
+    "alt": "A large cylindrical steel machine section on a heavy-load trailer at a construction site.",
+    "kind": "machine",
+    "modules": [
+      "st-tbm-tunnelling",
+      "sv-equipment-and-services"
+    ],
+    "models": [
+      "tbm-epb"
+    ],
+    "author": "Raimond Spekking",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nord-S%C3%BCd-Stadtbahn_K%C3%B6ln_-_Teil_einer_Schildvortriebsmaschine.jpg",
+    "width": 1280,
+    "height": 834
+  },
+  {
+    "id": "segment-ring-display",
+    "commonsTitle": "File:Voorafvervaardigde betonring, 5 segmente en sluitsteen, Asrivieruitval.jpg",
+    "title": "A segment ring",
+    "caption": "A precast concrete ring of five segments and a key segment: the typical lining of the Delivery Tunnel North, Lesotho Highlands Water Project.",
+    "alt": "A full circular ring made of curved concrete segments, displayed outdoors.",
+    "kind": "support",
+    "modules": [
+      "st-tbm-tunnelling",
+      "st-support-design-intro"
+    ],
+    "models": [
+      "tbm-epb"
+    ],
+    "author": "JMK",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Voorafvervaardigde_betonring,_5_segmente_en_sluitsteen,_Asrivieruitval.jpg",
+    "width": 1280,
+    "height": 1060
+  },
+  {
+    "id": "segments-stockpile",
+    "commonsTitle": "File:Construction site at the western portal of the Bossler Tunnel 03.jpg",
+    "title": "Segments stockpiled at a portal",
+    "caption": "Precast lining segments stored at the western portal site of the Bossler Tunnel, Germany, ready to go into the tunnel.",
+    "alt": "Rows of curved concrete tunnel segments stacked at an outdoor construction site.",
+    "kind": "site",
+    "modules": [
+      "st-tbm-tunnelling",
+      "sv-equipment-and-services"
+    ],
+    "models": [
+      "tbm-epb"
+    ],
+    "author": "NearEMPTiness",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Construction_site_at_the_western_portal_of_the_Bossler_Tunnel_03.jpg",
+    "width": 1280,
+    "height": 852
+  },
+  {
+    "id": "cast-iron-segment-lining",
+    "commonsTitle": "File:Greenwich Foot Tunnel - ring segment lining.jpg",
+    "title": "Cast iron segment lining",
+    "caption": "A section of the Greenwich Foot Tunnel, London, rebuilt with bolted cast iron segments after bomb damage in 1940: an early form of segmental lining.",
+    "alt": "A tiled pedestrian tunnel where one section is lined with bolted cast iron rings.",
+    "kind": "support",
+    "modules": [
+      "st-support-design-intro",
+      "st-tunnels-introduction"
+    ],
+    "models": [],
+    "author": "Spudgun67",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Greenwich_Foot_Tunnel_-_ring_segment_lining.jpg",
+    "width": 1280,
+    "height": 720
+  },
+  {
+    "id": "jumbo-at-face-natm",
+    "commonsTitle": "File:NATM.JPG",
+    "title": "Drill jumbo at the face",
+    "caption": "A drill jumbo at the face of a tunnel excavated by drilling and blasting, with shotcrete on the walls behind.",
+    "alt": "A two-boom drill jumbo with its booms raised at the end of a rock tunnel.",
+    "kind": "machine",
+    "modules": [
+      "op-jumbo-parts-and-controls",
+      "op-drilling-the-round",
+      "se-excavation-cycle"
+    ],
+    "models": [
+      "drill-jumbo"
+    ],
+    "author": "Allill at Korean Wikipedia",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:NATM.JPG",
+    "width": 1280,
+    "height": 960
+  },
+  {
+    "id": "jumbo-ceneri",
+    "commonsTitle": "File:Ceneri Base Tunnel Drilling Jumbo.jpg",
+    "title": "Drill jumbo, Ceneri Base Tunnel",
+    "caption": "A drilling jumbo used in the Ceneri Base Tunnel, Switzerland. Its booms carry the rock drills to the face.",
+    "alt": "A large red drill jumbo with several booms in a well-lit, shotcreted tunnel.",
+    "kind": "machine",
+    "modules": [
+      "op-jumbo-parts-and-controls",
+      "op-prestart-checks"
+    ],
+    "models": [
+      "drill-jumbo"
+    ],
+    "author": "Martin Chovanec",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ceneri_Base_Tunnel_Drilling_Jumbo.jpg",
+    "width": 1280,
+    "height": 856
+  },
+  {
+    "id": "jumbo-pilot-tunnel",
+    "commonsTitle": "File:Pilot Tunnel High Res.jpg",
+    "title": "Conventional excavation with a jumbo",
+    "caption": "A tunnel in rock under construction by conventional excavation, with a drill jumbo at the excavation face.",
+    "alt": "A drill jumbo lit up at the far end of a rough rock tunnel.",
+    "kind": "process",
+    "modules": [
+      "op-drilling-the-round",
+      "op-setup-at-the-face",
+      "core-how-tunnels-are-built"
+    ],
+    "models": [
+      "drill-jumbo"
+    ],
+    "author": "RockDocDrDay",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pilot_Tunnel_High_Res.jpg",
+    "width": 1280,
+    "height": 1656
+  },
+  {
+    "id": "shotcrete-karavanke",
+    "commonsTitle": "File:Predor Karavanke Construction Site 14.jpg",
+    "title": "Shotcrete at the Karavanke tunnel",
+    "caption": "Shotcreting work at the south portal of the Karavanke road tunnel, Slovenia: a spraying boom applies concrete to the rock.",
+    "alt": "A spraying boom with hoses reaching up to the rock surface of a tunnel.",
+    "kind": "support",
+    "modules": [
+      "se-bolting-and-shotcrete"
+    ],
+    "models": [
+      "shotcrete-sprayer"
+    ],
+    "author": "DARS d.d.",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Predor_Karavanke_Construction_Site_14.jpg",
+    "width": 1280,
+    "height": 960
+  },
+  {
+    "id": "rock-drill-carriage-historic",
+    "commonsTitle": "File:Schram's Rock Drill Carriage.jpg",
+    "title": "Early rock drill carriage",
+    "caption": "A rock drill carriage for driving large tunnels, from an early 20th-century handbook: the forerunner of the drill jumbo.",
+    "alt": "An engraving of a wheeled frame carrying several rock drills on vertical columns.",
+    "kind": "machine",
+    "modules": [
+      "op-jumbo-parts-and-controls",
+      "st-tunnels-introduction"
+    ],
+    "models": [
+      "drill-jumbo"
+    ],
+    "author": "Davies, E. Henry (Edward Henry)",
+    "licence": "Public domain",
+    "licenceUrl": null,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schram%27s_Rock_Drill_Carriage.jpg",
+    "width": 1280,
+    "height": 946
+  },
+  {
+    "id": "gotthard-drill-1870s",
+    "commonsTitle": "File:Druckluft Bohrmaschine.jpg",
+    "title": "Compressed-air drill, Gotthard 1870s",
+    "caption": "A compressed-air drilling machine used to drive the Gotthard rail tunnel, completed in 1882.",
+    "alt": "A black and white photo of an old compressed-air rock drilling machine on a wheeled frame.",
+    "kind": "machine",
+    "modules": [
+      "op-jumbo-parts-and-controls",
+      "st-tunnels-introduction"
+    ],
+    "models": [
+      "drill-jumbo"
+    ],
+    "author": "Unknown author (uploaded by Adrian Michael)",
+    "licence": "Public domain",
+    "licenceUrl": null,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Druckluft_Bohrmaschine.jpg",
+    "width": 1280,
+    "height": 860
+  },
+  {
+    "id": "jumbo-carriage-1930",
+    "commonsTitle": "File:Contract No. 14, East Portion, Wachusett-Coldbrook Tunnel, West Boylston, Holden, Rutland, jumbo drill carriage used at Shafts 2 and 4, Holden, Mass., Jun. 15, 1930 - DPLA - 1622324c8fd64f36dcb99aaa2fe1d839.jpg",
+    "title": "Jumbo drill carriage, 1930",
+    "caption": "A jumbo drill carriage used at shafts of the Wachusett-Coldbrook Tunnel, Massachusetts (1930).",
+    "alt": "A black and white archive photo of a drill carriage with coiled hoses in a tunnel.",
+    "kind": "machine",
+    "modules": [
+      "op-jumbo-parts-and-controls",
+      "st-tunnels-introduction"
+    ],
+    "models": [
+      "drill-jumbo"
+    ],
+    "author": "Massachusetts. Metropolitan District Water Supply Commission, Snow, Russell, 1902-1969",
+    "licence": "Public domain",
+    "licenceUrl": null,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Contract_No._14,_East_Portion,_Wachusett-Coldbrook_Tunnel,_West_Boylston,_Holden,_Rutland,_jumbo_drill_carriage_used_at_Shafts_2_and_4,_Holden,_Mass.,_Jun._15,_1930_-_DPLA_-_1622324c8fd64f36dcb99aaa2fe1d839.jpg",
+    "width": 1280,
+    "height": 808
+  },
+  {
+    "id": "drilling-crossrail",
+    "commonsTitle": "File:Drilling in Crossrail tunnel (11421397204).jpg",
+    "title": "Drilling in the Crossrail tunnel",
+    "caption": "Drilling at the face in a Crossrail tunnel excavated by sprayed-concrete methods, London.",
+    "alt": "A yellow drilling machine working at the face of a tunnel lined with sprayed concrete.",
+    "kind": "process",
+    "modules": [
+      "op-drilling-the-round",
+      "se-natm-sequential-excavation"
+    ],
+    "models": [
+      "drill-jumbo"
+    ],
+    "author": "Matt Brown from London, England",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Drilling_in_Crossrail_tunnel_(11421397204).jpg",
+    "width": 1280,
+    "height": 1706
+  },
+  {
+    "id": "pipe-umbrella-soft-ground",
+    "commonsTitle": "File:AB - Ruckhalde Tunnel (32289482573).jpg",
+    "title": "Pipe umbrella in soft ground",
+    "caption": "Ruckhalde tunnel, St Gallen: a ring of steel pipes drilled over the crown and injected with cement at high pressure to stabilise soft ground before excavation.",
+    "alt": "A tunnel face covered in shotcrete, with a ring of pipe ends around the crown marked in red.",
+    "kind": "support",
+    "modules": [
+      "st-support-design-intro",
+      "sv-overseeing-excavation-and-support",
+      "se-geology-and-rock-mass"
+    ],
+    "models": [
+      "tunnel-cross-section"
+    ],
+    "author": "Kecko from Rural area, Eastern Switzerland",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:AB_-_Ruckhalde_Tunnel_(32289482573).jpg",
+    "width": 1280,
+    "height": 854
+  },
+  {
+    "id": "freshly-excavated-face",
+    "commonsTitle": "File:Tunnel end Onkalo.jpg",
+    "title": "A freshly excavated face",
+    "caption": "The face of a recently excavated tunnel in the Onkalo repository, Finland, showing the rock and its structure.",
+    "alt": "The end of a rock tunnel, lit up, with light and dark bands in the rock.",
+    "kind": "site",
+    "modules": [
+      "se-geology-and-rock-mass",
+      "op-setup-at-the-face"
+    ],
+    "models": [],
+    "author": "kallerna",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tunnel_end_Onkalo.jpg",
+    "width": 1280,
+    "height": 854
+  },
+  {
+    "id": "blast-in-cavern",
+    "commonsTitle": "File:Still009 (8637857975).jpg",
+    "title": "Blast underground",
+    "caption": "The moment of a blast during excavation of the East Side Access caverns under Grand Central Terminal, New York.",
+    "alt": "A burst of rock and dust thrown out from a rock face in a dark cavern.",
+    "kind": "process",
+    "modules": [
+      "se-charging-and-blasting",
+      "sv-supervising-blasting",
+      "se-excavation-cycle"
+    ],
+    "models": [],
+    "author": "Metropolitan Transportation Authority of the State of New York",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Still009_(8637857975).jpg",
+    "width": 1280,
+    "height": 720
+  },
+  {
+    "id": "blast-flash",
+    "commonsTitle": "File:Still005 (8637857997).jpg",
+    "title": "Blast flash",
+    "caption": "The flash of a blast in the East Side Access caverns, New York. Everyone is well away and out of sight of the face when a round is fired.",
+    "alt": "A bright orange flash lighting up a rock face in a dark cavern.",
+    "kind": "process",
+    "modules": [
+      "se-charging-and-blasting",
+      "sv-supervising-blasting"
+    ],
+    "models": [],
+    "author": "Metropolitan Transportation Authority of the State of New York",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Still005_(8637857997).jpg",
+    "width": 1280,
+    "height": 720
+  },
+  {
+    "id": "loader-scooptram",
+    "commonsTitle": "File:VKG Ojamaa kaevandus.jpg",
+    "title": "Underground loader",
+    "caption": "An Atlas Copco Scooptram ST7 underground loader with a full bucket in the Ojamaa mine, Estonia. Loaders like this muck out a blasted round.",
+    "alt": "A large underground loader with a raised bucket full of rock in a dark mine tunnel.",
+    "kind": "machine",
+    "modules": [
+      "se-excavation-cycle",
+      "sv-equipment-and-services"
+    ],
+    "models": [
+      "wheel-loader"
+    ],
+    "author": "Kaupo Kikkas",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:VKG_Ojamaa_kaevandus.jpg",
+    "width": 1280,
+    "height": 822
+  },
+  {
+    "id": "loader-hauling-rock",
+    "commonsTitle": "File:Подземный горнодобывающий погрузчик, вероятно, Cat R1700, везёт породу в шахте.jpg",
+    "title": "Loader hauling rock",
+    "caption": "An underground loader, likely a Cat R1700, hauling rock in a mine in Pavlodar, Kazakhstan.",
+    "alt": "An underground loader with its headlights on carrying a bucket of rock through a dark tunnel.",
+    "kind": "machine",
+    "modules": [
+      "se-excavation-cycle"
+    ],
+    "models": [
+      "wheel-loader"
+    ],
+    "author": "Unknown author",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BE%D0%B4%D0%B7%D0%B5%D0%BC%D0%BD%D1%8B%D0%B9_%D0%B3%D0%BE%D1%80%D0%BD%D0%BE%D0%B4%D0%BE%D0%B1%D1%8B%D0%B2%D0%B0%D1%8E%D1%89%D0%B8%D0%B9_%D0%BF%D0%BE%D0%B3%D1%80%D1%83%D0%B7%D1%87%D0%B8%D0%BA,_%D0%B2%D0%B5%D1%80%D0%BE%D1%8F%D1%82%D0%BD%D0%BE,_Cat_R1700,_%D0%B2%D0%B5%D0%B7%D1%91%D1%82_%D0%BF%D0%BE%D1%80%D0%BE%D0%B4%D1%83_%D0%B2_%D1%88%D0%B0%D1%85%D1%82%D0%B5.jpg",
+    "width": 1280,
+    "height": 854
+  },
+  {
+    "id": "lhd-loader",
+    "commonsTitle": "File:Sandvik LH517 LHD.JPG",
+    "title": "Load-haul-dump loader",
+    "caption": "A Sandvik LH517 load-haul-dump (LHD) loader used underground.",
+    "alt": "A large yellow underground loader parked on a gravel surface.",
+    "kind": "machine",
+    "modules": [
+      "se-excavation-cycle",
+      "op-maintenance-and-troubleshooting"
+    ],
+    "models": [
+      "wheel-loader"
+    ],
+    "author": "Kelapstick",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sandvik_LH517_LHD.JPG",
+    "width": 1280,
+    "height": 960
+  },
+  {
+    "id": "excavator-soft-ground",
+    "commonsTitle": "File:AB - Ruckhalde Tunnel (32722219490).jpg",
+    "title": "Excavating soft ground",
+    "caption": "Ruckhalde tunnel, St Gallen: an excavator digs soft, moist ground that was first stabilised with shotcrete.",
+    "alt": "The arm and tracks of an excavator digging into soft ground at a tunnel face.",
+    "kind": "process",
+    "modules": [
+      "se-natm-sequential-excavation",
+      "sv-overseeing-excavation-and-support"
+    ],
+    "models": [
+      "natm-sequence"
+    ],
+    "author": "Kecko from Rural area, Eastern Switzerland",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:AB_-_Ruckhalde_Tunnel_(32722219490).jpg",
+    "width": 1280,
+    "height": 854
+  },
+  {
+    "id": "excavator-gautrain",
+    "commonsTitle": "File:GautrainMushroom13.JPG",
+    "title": "Excavator in a large tunnel",
+    "caption": "An excavator working in the Gautrain rail tunnel near Johannesburg, from the Mushroom Farm shaft.",
+    "alt": "A yellow excavator in a wide, lit rock tunnel with spoil on the floor.",
+    "kind": "site",
+    "modules": [
+      "se-excavation-cycle"
+    ],
+    "models": [
+      "wheel-loader"
+    ],
+    "author": "Manuguf",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:GautrainMushroom13.JPG",
+    "width": 1280,
+    "height": 720
+  },
+  {
+    "id": "mucking-1929",
+    "commonsTitle": "File:Contract No. 17, West Portion, Wachusett-Coldbrook Tunnel, Rutland, Oakham, Barre, Shaft 7, looking east into Shaft 6, Rutland, Mass., Oct. 25, 1929 - DPLA - 5e479392247c90eda98517393eb895f2.jpg",
+    "title": "Mucking out, 1929",
+    "caption": "Crews and a muck car in the Wachusett-Coldbrook Tunnel, Massachusetts (1929).",
+    "alt": "A black and white archive photo of workers loading rock into a small rail car in a rock tunnel.",
+    "kind": "process",
+    "modules": [
+      "se-excavation-cycle",
+      "st-tunnels-introduction"
+    ],
+    "models": [],
+    "author": "Massachusetts. Metropolitan District Water Supply Commission, Remington, Carl A., 1902-1982",
+    "licence": "Public domain",
+    "licenceUrl": null,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Contract_No._17,_West_Portion,_Wachusett-Coldbrook_Tunnel,_Rutland,_Oakham,_Barre,_Shaft_7,_looking_east_into_Shaft_6,_Rutland,_Mass.,_Oct._25,_1929_-_DPLA_-_5e479392247c90eda98517393eb895f2.jpg",
+    "width": 1280,
+    "height": 822
+  },
+  {
+    "id": "muck-conveyor-gotthard",
+    "commonsTitle": "File:Gothard Basistunnel erstfeld.jpg",
+    "title": "Muck conveyor at a portal",
+    "caption": "Site installations at the north portal of the Gotthard Base Tunnel in 2007, with long conveyors carrying excavated rock out of the tunnel.",
+    "alt": "Yellow conveyor belts on steel frames leading away from a mountain tunnel site.",
+    "kind": "site",
+    "modules": [
+      "sv-equipment-and-services",
+      "se-excavation-cycle"
+    ],
+    "models": [],
+    "author": "Tristan Liardon",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gothard_Basistunnel_erstfeld.jpg",
+    "width": 1280,
+    "height": 692
+  },
+  {
+    "id": "lining-work-cavern",
+    "commonsTitle": "File:East Side Access Update- March 2016 (25493406500).jpg",
+    "title": "Working at height in a cavern",
+    "caption": "A crew on an elevated platform working on the wall of a cavern for the East Side Access project under Grand Central Terminal, New York (2016).",
+    "alt": "A worker on an elevated work platform beside a tall rock wall covered in steel mesh.",
+    "kind": "support",
+    "modules": [
+      "se-bolting-and-shotcrete",
+      "core-site-induction"
+    ],
+    "models": [
+      "shotcrete-sprayer"
+    ],
+    "author": "Metropolitan Transportation Authority of the State of New York",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:East_Side_Access_Update-_March_2016_(25493406500).jpg",
+    "width": 1280,
+    "height": 844
+  },
+  {
+    "id": "invert-concrete",
+    "commonsTitle": "File:GautrainMushroom06.JPG",
+    "title": "Casting the invert",
+    "caption": "Casting concrete for the invert (the tunnel floor) in the Gautrain tunnel near Johannesburg.",
+    "alt": "Workers in orange overalls guiding a concrete pump hose in a tunnel.",
+    "kind": "support",
+    "modules": [
+      "se-natm-sequential-excavation",
+      "st-support-design-intro"
+    ],
+    "models": [
+      "natm-sequence"
+    ],
+    "author": "Manuguf",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:GautrainMushroom06.JPG",
+    "width": 1280,
+    "height": 960
+  },
+  {
+    "id": "shotcreted-tunnel-gotthard",
+    "commonsTitle": "File:Bodio - GBT Bypass tunnel (30488222391).jpg",
+    "title": "A shotcreted tunnel",
+    "caption": "A bypass tunnel at Bodio for the Gotthard Base Tunnel, its rock sealed with shotcrete.",
+    "alt": "A light grey tunnel with a rough sprayed-concrete surface and a wet floor.",
+    "kind": "support",
+    "modules": [
+      "se-bolting-and-shotcrete"
+    ],
+    "models": [
+      "shotcrete-sprayer"
+    ],
+    "author": "Kecko",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bodio_-_GBT_Bypass_tunnel_(30488222391).jpg",
+    "width": 1280,
+    "height": 854
+  },
+  {
+    "id": "sprayed-concrete-crossrail",
+    "commonsTitle": "File:Crossrail tunnel (11421380766).jpg",
+    "title": "Sprayed concrete tunnel, Crossrail",
+    "caption": "A Crossrail tunnel built with sprayed concrete, London, with the crew working inside.",
+    "alt": "A round tunnel with a sprayed-concrete lining and workers in orange far down it.",
+    "kind": "support",
+    "modules": [
+      "se-bolting-and-shotcrete",
+      "se-natm-sequential-excavation"
+    ],
+    "models": [
+      "shotcrete-sprayer"
+    ],
+    "author": "Matt Brown from London, England",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crossrail_tunnel_(11421380766).jpg",
+    "width": 1280,
+    "height": 960
+  },
+  {
+    "id": "shotcrete-machine-historic",
+    "commonsTitle": "File:Tunnelbau-Spritzbueffel.jpg",
+    "title": "Shotcrete machine",
+    "caption": "A shotcrete spraying machine used for the sprayed-concrete shell of the Müß tunnel, Germany.",
+    "alt": "A weathered shotcrete spraying machine with hoses and a boom on wheels at a construction site.",
+    "kind": "machine",
+    "modules": [
+      "se-bolting-and-shotcrete"
+    ],
+    "models": [
+      "shotcrete-sprayer"
+    ],
+    "author": "Störfix",
+    "licence": "CC BY-SA 3.0 de",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tunnelbau-Spritzbueffel.jpg",
+    "width": 1280,
+    "height": 854
+  },
+  {
+    "id": "rock-bolts-and-mesh",
+    "commonsTitle": "File:Rock bolts (Orphan Girl Mine, Butte, Montana, USA) 6.jpg",
+    "title": "Rock bolts and mesh",
+    "caption": "Rock bolts and wire mesh holding the rock in a mine tunnel, Orphan Girl Mine, Butte, Montana.",
+    "alt": "The rough roof of a mine tunnel covered in wire mesh, with bolt plates pinning it to the rock.",
+    "kind": "support",
+    "modules": [
+      "se-bolting-and-shotcrete",
+      "st-support-design-intro"
+    ],
+    "models": [
+      "rock-bolter"
+    ],
+    "author": "James St. John",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rock_bolts_(Orphan_Girl_Mine,_Butte,_Montana,_USA)_6.jpg",
+    "width": 1280,
+    "height": 960
+  },
+  {
+    "id": "rock-bolt-pattern-roof",
+    "commonsTitle": "File:Maxville Limestone (Mississippian; Black 17 Mine, White Cottage, Ohio, USA) 3 (31337758718).jpg",
+    "title": "A rock bolt pattern",
+    "caption": "Rock bolts installed in a regular pattern in the roof of a limestone mine, Ohio.",
+    "alt": "A flat rock roof with bolt plates in rows.",
+    "kind": "support",
+    "modules": [
+      "se-bolting-and-shotcrete",
+      "sv-safety-inspections"
+    ],
+    "models": [
+      "rock-bolter"
+    ],
+    "author": "James St. John",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maxville_Limestone_(Mississippian;_Black_17_Mine,_White_Cottage,_Ohio,_USA)_3_(31337758718).jpg",
+    "width": 1280,
+    "height": 960
+  },
+  {
+    "id": "steel-arches-canopy",
+    "commonsTitle": "File:AB - Ruckhalde Tunnel (32722376620).jpg",
+    "title": "Steel arches under a canopy",
+    "caption": "Ruckhalde tunnel, St Gallen: steel arches installed under the pipe canopy, with steel-fibre shotcrete between them.",
+    "alt": "Curved steel arches lying in a tunnel heading under a rough concrete roof.",
+    "kind": "support",
+    "modules": [
+      "se-natm-sequential-excavation",
+      "st-support-design-intro"
+    ],
+    "models": [
+      "tunnel-cross-section"
+    ],
+    "author": "Kecko from Rural area, Eastern Switzerland",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:AB_-_Ruckhalde_Tunnel_(32722376620).jpg",
+    "width": 1280,
+    "height": 854
+  },
+  {
+    "id": "cavern-lining-works",
+    "commonsTitle": "File:East Side Access Update- March 2016 (25493406970).jpg",
+    "title": "Lining works in a cavern",
+    "caption": "Work in the East Side Access caverns under Grand Central Terminal, New York (2016), with the lining under way.",
+    "alt": "A large arched cavern with work platforms and sheeting along the walls.",
+    "kind": "support",
+    "modules": [
+      "st-support-design-intro",
+      "core-groundwater"
+    ],
+    "models": [
+      "tunnel-cross-section"
+    ],
+    "author": "Metropolitan Transportation Authority of the State of New York",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:East_Side_Access_Update-_March_2016_(25493406970).jpg",
+    "width": 1280,
+    "height": 852
+  },
+  {
+    "id": "formwork-gautrain",
+    "commonsTitle": "File:GautrainMushroom11.JPG",
+    "title": "Formwork for a concrete wall",
+    "caption": "Formwork for casting a wall that divides the Gautrain tunnel into two galleries, near Johannesburg.",
+    "alt": "Large steel formwork and scaffolding along one side of a wide tunnel.",
+    "kind": "support",
+    "modules": [
+      "st-support-design-intro"
+    ],
+    "models": [],
+    "author": "Manuguf",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:GautrainMushroom11.JPG",
+    "width": 1280,
+    "height": 720
+  },
+  {
+    "id": "ventilation-duct-gotthard",
+    "commonsTitle": "File:GBT MFS Faido TV-OS.jpg",
+    "title": "Ventilation in a long tunnel",
+    "caption": "A junction in the eastern tube of the Gotthard Base Tunnel at the Faido multi-function station during construction, with a large ventilation duct along the crown.",
+    "alt": "A long, lit tunnel with a large ventilation duct running along the roof.",
+    "kind": "site",
+    "modules": [
+      "core-ventilation",
+      "sv-equipment-and-services"
+    ],
+    "models": [],
+    "author": "Cooper.ch",
+    "licence": "CC BY-SA 2.5",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:GBT_MFS_Faido_TV-OS.jpg",
+    "width": 1280,
+    "height": 960
+  },
+  {
+    "id": "ventilation-shaft",
+    "commonsTitle": "File:MCL-Swan-St-vent-shaft.jpg",
+    "title": "At the foot of a ventilation shaft",
+    "caption": "The base of a ventilation shaft in Melbourne, looking up the shaft with its duct.",
+    "alt": "Looking up a tall concrete shaft with a large curved duct inside.",
+    "kind": "site",
+    "modules": [
+      "core-ventilation"
+    ],
+    "models": [],
+    "author": "Ecb at English Wikipedia",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:MCL-Swan-St-vent-shaft.jpg",
+    "width": 1280,
+    "height": 876
+  },
+  {
+    "id": "tunnel-fan-wagon",
+    "commonsTitle": "File:Südbahn - GN Gl1 Bt-Sem (24).jpg",
+    "title": "A tunnel ventilation fan",
+    "caption": "A large fan on a rail wagon used to ventilate a tunnel during works on the Semmering railway, Austria.",
+    "alt": "A large cylindrical fan mounted on a flat rail wagon.",
+    "kind": "machine",
+    "modules": [
+      "core-ventilation",
+      "sv-equipment-and-services"
+    ],
+    "models": [],
+    "author": "Steindy",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:S%C3%BCdbahn_-_GN_Gl1_Bt-Sem_(24).jpg",
+    "width": 1280,
+    "height": 854
+  },
+  {
+    "id": "wet-tunnel-bibra",
+    "commonsTitle": "File:Bibra Tunnel North West 2010-03-03.jpg",
+    "title": "Water in a tunnel under construction",
+    "caption": "The northern tube of the Bibra Tunnel, Germany, during construction, with water on the floor.",
+    "alt": "A long round tunnel lit by lamps, with water and wet patches on the floor.",
+    "kind": "site",
+    "modules": [
+      "core-groundwater"
+    ],
+    "models": [],
+    "author": "Bigbug21",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bibra_Tunnel_North_West_2010-03-03.jpg",
+    "width": 1280,
+    "height": 854
+  },
+  {
+    "id": "water-dams-subway",
+    "commonsTitle": "File:Building Water Dams (6941653307).jpg",
+    "title": "Holding back water",
+    "caption": "Track workers building small dams to control water in a New York subway tunnel during maintenance.",
+    "alt": "Workers in hard hats on the track of a dimly lit tunnel with water around the rails.",
+    "kind": "safety",
+    "modules": [
+      "core-groundwater",
+      "op-maintenance-and-troubleshooting"
+    ],
+    "models": [],
+    "author": "Metropolitan Transportation Authority of the State of New York",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Building_Water_Dams_(6941653307).jpg",
+    "width": 1080,
+    "height": 720
+  },
+  {
+    "id": "portal-site-preda",
+    "commonsTitle": "File:Preda - Tunnel construction site (23422125643).jpg",
+    "title": "A portal construction site",
+    "caption": "The construction site above a new tunnel portal at Preda, Switzerland (Albula tunnel), in winter.",
+    "alt": "A mountain construction site with buildings, rail tracks and equipment in snow.",
+    "kind": "site",
+    "modules": [
+      "st-tunnels-introduction",
+      "core-how-tunnels-are-built"
+    ],
+    "models": [],
+    "author": "Kecko",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Preda_-_Tunnel_construction_site_(23422125643).jpg",
+    "width": 1280,
+    "height": 854
+  },
+  {
+    "id": "portal-excavation-mitchell-point",
+    "commonsTitle": "File:Tunnel entrance excavation (51554363793).jpg",
+    "title": "Starting a portal",
+    "caption": "Crews begin excavating the Mitchell Point Tunnel entrance, Oregon, stabilising the rock face before further excavation.",
+    "alt": "Two workers in high-visibility vests walking towards a rock slope where a tunnel entrance is being cut.",
+    "kind": "site",
+    "modules": [
+      "st-tunnels-introduction",
+      "core-site-induction"
+    ],
+    "models": [],
+    "author": "Oregon Department of Transportation",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tunnel_entrance_excavation_(51554363793).jpg",
+    "width": 1280,
+    "height": 962
+  },
+  {
+    "id": "portal-crossrail-royal-oak",
+    "commonsTitle": "File:Crossrail Tunnel Royal Oak Portal Construction.jpg",
+    "title": "An urban tunnel portal",
+    "caption": "Construction of the Crossrail tunnel portal west of Royal Oak station, London (2011).",
+    "alt": "A long excavated cutting with machines at work beside railway lines in a city.",
+    "kind": "site",
+    "modules": [
+      "st-tunnels-introduction",
+      "core-how-tunnels-are-built"
+    ],
+    "models": [],
+    "author": "Marcus Rowland",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crossrail_Tunnel_Royal_Oak_Portal_Construction.jpg",
+    "width": 1024,
+    "height": 682
+  },
+  {
+    "id": "metro-site-amsterdam",
+    "commonsTitle": "File:Amsterdam metro tunnel construction site.jpg",
+    "title": "A metro construction site in a city",
+    "caption": "The long construction site of the Noord-Zuidlijn metro tunnel under the centre of Amsterdam (2007).",
+    "alt": "A narrow construction site between old canal houses, with cranes and an excavation.",
+    "kind": "site",
+    "modules": [
+      "st-tunnels-introduction",
+      "core-how-tunnels-are-built"
+    ],
+    "models": [],
+    "author": "Fons Heijnsbroek from Amsterdam, Netherlands",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amsterdam_metro_tunnel_construction_site.jpg",
+    "width": 1280,
+    "height": 1706
+  },
+  {
+    "id": "portal-murovdagh",
+    "commonsTitle": "File:Murovdagh Tunnel under construction in Kalbajar District of Azerbaijan.jpg",
+    "title": "A mountain tunnel portal",
+    "caption": "The Murovdagh tunnel under construction in Kalbajar District, Azerbaijan.",
+    "alt": "A tunnel portal under construction at the foot of a bare mountain.",
+    "kind": "site",
+    "modules": [
+      "st-tunnels-introduction"
+    ],
+    "models": [],
+    "author": "Presidential Press and Information Office",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Murovdagh_Tunnel_under_construction_in_Kalbajar_District_of_Azerbaijan.jpg",
+    "width": 1280,
+    "height": 846
+  },
+  {
+    "id": "portal-site-bossler",
+    "commonsTitle": "File:Construction site at the western portal of the Bossler Tunnel 01.jpg",
+    "title": "Portal site layout",
+    "caption": "The construction site at the western portal of the Bossler Tunnel, Germany, with workshops, storage and rail track.",
+    "alt": "A tunnel construction site with cranes, sheds and rail tracks at a portal.",
+    "kind": "site",
+    "modules": [
+      "sv-equipment-and-services",
+      "core-site-induction"
+    ],
+    "models": [],
+    "author": "NearEMPTiness",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Construction_site_at_the_western_portal_of_the_Bossler_Tunnel_01.jpg",
+    "width": 1280,
+    "height": 852
+  },
+  {
+    "id": "tunnel-locomotive",
+    "commonsTitle": "File:Schöma locomotive at the construction site of the western portal of the Bossler Tunnel 03.jpg",
+    "title": "Tunnel locomotive",
+    "caption": "A Schöma locomotive at the western portal site of the Bossler Tunnel, used to haul materials and people through the tunnel.",
+    "alt": "A grey diesel locomotive on rails at a tunnel construction site.",
+    "kind": "machine",
+    "modules": [
+      "sv-equipment-and-services"
+    ],
+    "models": [],
+    "author": "NearEMPTiness",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sch%C3%B6ma_locomotive_at_the_construction_site_of_the_western_portal_of_the_Bossler_Tunnel_03.jpg",
+    "width": 1280,
+    "height": 852
+  },
+  {
+    "id": "gotthard-tube-construction",
+    "commonsTitle": "File:CH Gotthard Basistunnel Amsteg 1.jpg",
+    "title": "A long tube under construction",
+    "caption": "The eastern tube of the Gotthard Base Tunnel at the Amsteg site. The tunnel boring machine was already several kilometres ahead, out of sight.",
+    "alt": "A wet round tunnel with rail tracks and a works locomotive, lit by lamps along the wall.",
+    "kind": "site",
+    "modules": [
+      "st-tbm-tunnelling",
+      "sv-equipment-and-services"
+    ],
+    "models": [
+      "tbm-epb"
+    ],
+    "author": "Daniel Schwen",
+    "licence": "CC BY-SA 2.5",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:CH_Gotthard_Basistunnel_Amsteg_1.jpg",
+    "width": 1280,
+    "height": 960
+  },
+  {
+    "id": "cut-and-cover-drammen",
+    "commonsTitle": "File:Train tunnel construction Drammen (2).jpg",
+    "title": "Cut and cover with struts",
+    "caption": "A railway tunnel built by cut and cover in Drammen, Norway: an excavation held open by steel struts.",
+    "alt": "A deep rectangular excavation braced across with rows of steel struts, beside houses.",
+    "kind": "site",
+    "modules": [
+      "core-how-tunnels-are-built",
+      "st-tunnels-introduction"
+    ],
+    "models": [],
+    "author": "Peulle",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Train_tunnel_construction_Drammen_(2).jpg",
+    "width": 1280,
+    "height": 778
+  },
+  {
+    "id": "cut-and-cover-vancouver",
+    "commonsTitle": "File:Canada Line Construction Vancouver 2007 Cambie and 41st.jpg",
+    "title": "Cut and cover in a street",
+    "caption": "Cut-and-cover construction of the Canada Line at Cambie Street and 41st Avenue, Vancouver (2007), where a station was built.",
+    "alt": "A long excavation along a city street with decking, machines and traffic beside it.",
+    "kind": "site",
+    "modules": [
+      "core-how-tunnels-are-built"
+    ],
+    "models": [],
+    "author": "User:Whatever2009",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Canada_Line_Construction_Vancouver_2007_Cambie_and_41st.jpg",
+    "width": 1024,
+    "height": 768
+  },
+  {
+    "id": "cut-and-cover-hs2",
+    "commonsTitle": "File:HS2 cut and cover tunnel under construction, Burton Green - geograph.org.uk - 7678197.jpg",
+    "title": "A cut-and-cover tunnel",
+    "caption": "The HS2 cut-and-cover tunnel under construction at Burton Green, England.",
+    "alt": "A long arched concrete tunnel being built in an open trench, to be covered over.",
+    "kind": "site",
+    "modules": [
+      "core-how-tunnels-are-built"
+    ],
+    "models": [],
+    "author": "A J Paxton",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:HS2_cut_and_cover_tunnel_under_construction,_Burton_Green_-_geograph.org.uk_-_7678197.jpg",
+    "width": 1280,
+    "height": 960
+  },
+  {
+    "id": "cut-and-cover-ottawa",
+    "commonsTitle": "File:Construction of Line 1's Cut & Cover Tunnel - April 2022.png",
+    "title": "Cut-and-cover tunnel box",
+    "caption": "Construction of a cut-and-cover tunnel for the Ottawa O-Train Line 1 (2022).",
+    "alt": "A deep excavation with retaining walls and struts beside apartment buildings.",
+    "kind": "site",
+    "modules": [
+      "core-how-tunnels-are-built"
+    ],
+    "models": [],
+    "author": "Reece Martin",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Construction_of_Line_1%27s_Cut_%26_Cover_Tunnel_-_April_2022.png",
+    "width": 1280,
+    "height": 718
+  },
+  {
+    "id": "emergency-doors-gotthard",
+    "commonsTitle": "File:Amsteg - GBT Access Tunnel (30873109906).jpg",
+    "title": "Doors between tunnel and access",
+    "caption": "Armoured doors at the end of a former construction tunnel that leads into the Gotthard Base Tunnel, Amsteg.",
+    "alt": "Two heavy black doors set in a concrete wall in an underground space.",
+    "kind": "safety",
+    "modules": [
+      "core-emergency-response"
+    ],
+    "models": [],
+    "author": "Kecko",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amsteg_-_GBT_Access_Tunnel_(30873109906).jpg",
+    "width": 1280,
+    "height": 854
+  },
+  {
+    "id": "crossover-gotthard",
+    "commonsTitle": "File:20141120 gotthard-basistunnel05-wiki.jpg",
+    "title": "Crossover under construction",
+    "caption": "The Faido crossover in the Gotthard Base Tunnel during construction; yellow temporary doors stop draughts between the tubes.",
+    "alt": "A wide tunnel junction where two tubes meet, with yellow doors in the openings.",
+    "kind": "safety",
+    "modules": [
+      "core-emergency-response",
+      "core-ventilation"
+    ],
+    "models": [],
+    "author": "Hannes Ortlieb",
+    "licence": "CC BY-SA 3.0 de",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:20141120_gotthard-basistunnel05-wiki.jpg",
+    "width": 1280,
+    "height": 854
+  },
+  {
+    "id": "confined-space-rescue",
+    "commonsTitle": "File:48th CES Firefighters conduct confined space training (4782891).jpg",
+    "title": "Confined space rescue training",
+    "caption": "Firefighters in breathing apparatus practise recovering a casualty in a confined space.",
+    "alt": "Two firefighters in helmets and breathing apparatus carry a dummy casualty through a narrow space.",
+    "kind": "safety",
+    "modules": [
+      "core-emergency-response",
+      "sv-incidents-and-accidents"
+    ],
+    "models": [],
+    "author": "U.S. Air Force 148FW by Airman 1st Class Christopher Sparks",
+    "licence": "Public domain",
+    "licenceUrl": null,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:48th_CES_Firefighters_conduct_confined_space_training_(4782891).jpg",
+    "width": 1280,
+    "height": 854
+  },
+  {
+    "id": "inspection-old-gotthard",
+    "commonsTitle": "File:Gotthard Inside II - The tunnel from 1882 (22693680876).jpg",
+    "title": "Inspecting an old tunnel",
+    "caption": "A crew in high-visibility clothing in the old Gotthard rail tunnel, built 1872 to 1882.",
+    "alt": "Workers in orange high-visibility clothing standing on the track in a dark tunnel.",
+    "kind": "safety",
+    "modules": [
+      "sv-safety-inspections",
+      "st-tunnels-introduction"
+    ],
+    "models": [],
+    "author": "Kecko",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gotthard_Inside_II_-_The_tunnel_from_1882_(22693680876).jpg",
+    "width": 1280,
+    "height": 854
+  },
+  {
+    "id": "drainage-maintenance",
+    "commonsTitle": "File:Chipping Drainage Pockets, (6798392050).jpg",
+    "title": "Clearing drainage",
+    "caption": "Track workers chipping out drainage pockets in a New York subway tunnel during planned maintenance.",
+    "alt": "A worker uses a hand tool to clear a drainage channel beside a rail in a tunnel.",
+    "kind": "safety",
+    "modules": [
+      "core-groundwater",
+      "op-maintenance-and-troubleshooting"
+    ],
+    "models": [],
+    "author": "Metropolitan Transportation Authority of the State of New York",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chipping_Drainage_Pockets,_(6798392050).jpg",
+    "width": 1080,
+    "height": 720
+  },
+  {
+    "id": "track-crew-maintenance",
+    "commonsTitle": "File:Plate Renewal (6795538540).jpg",
+    "title": "A maintenance crew",
+    "caption": "A track crew renewing plates in a New York subway tunnel during planned maintenance.",
+    "alt": "A group of workers in high-visibility vests and hard hats working on the track in a tunnel.",
+    "kind": "safety",
+    "modules": [
+      "sv-supervising-the-crew",
+      "op-working-with-others",
+      "sv-safety-inspections"
+    ],
+    "models": [],
+    "author": "Metropolitan Transportation Authority of the State of New York",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plate_Renewal_(6795538540).jpg",
+    "width": 1080,
+    "height": 720
+  },
+  {
+    "id": "concrete-trucks-tunnel",
+    "commonsTitle": "File:GautrainMushroom08.JPG",
+    "title": "Concrete trucks underground",
+    "caption": "Concrete mixer trucks working in the Gautrain tunnel near Johannesburg.",
+    "alt": "A white concrete mixer truck parked in a large lit rock tunnel.",
+    "kind": "site",
+    "modules": [
+      "sv-equipment-and-services"
+    ],
+    "models": [],
+    "author": "Manuguf",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:GautrainMushroom08.JPG",
+    "width": 1280,
+    "height": 720
+  },
+  {
+    "id": "gautrain-cavern-works",
+    "commonsTitle": "File:GautrainMushroom01.JPG",
+    "title": "Works at a shaft cavern",
+    "caption": "Tunnel construction for the Gautrain at the Mushroom Farm shaft, near Johannesburg, with a crew and machinery in a large rock cavern.",
+    "alt": "A large rock cavern with scaffolding, machinery and a worker in orange.",
+    "kind": "site",
+    "modules": [
+      "core-site-induction",
+      "sv-supervising-the-crew"
+    ],
+    "models": [],
+    "author": "Manuguf",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:GautrainMushroom01.JPG",
+    "width": 1280,
+    "height": 720
+  }
+]

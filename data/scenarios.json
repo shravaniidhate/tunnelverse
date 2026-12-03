@@ -1,0 +1,763 @@
+[
+  {
+    "draft": true,
+    "id": "unexpected-while-drilling",
+    "title": "Something unexpected while drilling the round",
+    "area": "drill-and-blast",
+    "moduleId": "op-drilling-the-round",
+    "summary": "You are drilling the round on a two-boom jumbo when things start to go differently from the plan.",
+    "start": "old-hole",
+    "sources": [
+      "S1 MIN/N1209 PC6, PC18",
+      "S5 RIIBHD302E",
+      "S20 NSW SA23-02"
+    ],
+    "nodes": [
+      {
+        "id": "old-hole",
+        "situation": "Halfway through the round, the bit on the right boom suddenly drops forward: it has broken into an old hole (a socket) left from the last blast.",
+        "modelId": "drill-jumbo",
+        "choices": [
+          {
+            "id": "stop",
+            "text": "Stop drilling at once, pull back, and follow the misfire procedure",
+            "rating": "best",
+            "feedback": "Right. A socket may contain explosives. Stop, keep clear, and let the authorised person deal with it.",
+            "next": "reported"
+          },
+          {
+            "id": "move",
+            "text": "Move the bit a little to one side and drill next to it",
+            "rating": "unsafe",
+            "feedback": "Never drill into or next to an old hole: it may contain explosives that can detonate.",
+            "lessonId": "op-drilling-the-round--2"
+          },
+          {
+            "id": "finish",
+            "text": "Finish the hole you are on, then report it at the end",
+            "rating": "unsafe",
+            "feedback": "Drilling on into a socket can set off explosives left in it. Stop at once.",
+            "lessonId": "op-drilling-the-round--2"
+          }
+        ]
+      },
+      {
+        "id": "reported",
+        "situation": "The blaster has checked the socket and made it safe. You can carry on. A little later your offsider signals that a bit on the left boom is worn and needs changing.",
+        "choices": [
+          {
+            "id": "immobilise",
+            "text": "Stop drilling, immobilise both booms, confirm it with your offsider by signal, then let them change the bit",
+            "rating": "best",
+            "feedback": "Right. Immobilised booms and a confirmed signal protect your offsider in the danger zone.",
+            "next": "water"
+          },
+          {
+            "id": "slow",
+            "text": "Slow the rotation right down so they can change it quickly",
+            "rating": "unsafe",
+            "feedback": "Changing consumables while anything rotates is how entanglement injuries happen. Immobilise first.",
+            "lessonId": "op-jumbo-parts-and-controls--4"
+          },
+          {
+            "id": "later",
+            "text": "Tell them to wait until the round is finished, and keep drilling with the worn bit",
+            "rating": "poor",
+            "feedback": "Safe, but a worn bit drills badly and can jam. Better to stop and change it properly.",
+            "next": "water"
+          }
+        ]
+      },
+      {
+        "id": "water",
+        "situation": "On the last few holes, water starts coming out of one hole more strongly than the others, and it is slightly muddy.",
+        "choices": [
+          {
+            "id": "report",
+            "text": "Stop that hole, tell your supervisor now, and record it for the charging crew",
+            "rating": "best",
+            "feedback": "Right. More water, and muddy water, are warning signs. The supervisor and engineer decide what to do.",
+            "next": "done"
+          },
+          {
+            "id": "note",
+            "text": "Finish the round and mention it in the end-of-shift report",
+            "rating": "poor",
+            "feedback": "Muddy water may mean ground is being washed out. It needs attention now, not at the end of the shift.",
+            "next": "done"
+          },
+          {
+            "id": "ignore",
+            "text": "Ignore it; water is normal underground",
+            "rating": "poor",
+            "feedback": "Some water is normal; a change is not. Changes are the warning signs.",
+            "next": "done"
+          }
+        ]
+      },
+      {
+        "id": "done",
+        "situation": "The round is drilled and handed over.",
+        "choices": [],
+        "outcome": "You stopped for each hazard and reported what you found. The charging crew knows about the socket and the wet hole."
+      }
+    ]
+  },
+  {
+    "draft": true,
+    "id": "re-entry-after-blast",
+    "title": "Re-entry after a blast",
+    "area": "drill-and-blast",
+    "moduleId": "sv-supervising-blasting",
+    "summary": "You are the shift supervisor. The round has just been fired and the next crew is waiting.",
+    "start": "waiting",
+    "sources": [
+      "S2 MIN/N1213",
+      "S1 MIN/N1209 PC13; MIN/N1702 PC10"
+    ],
+    "nodes": [
+      {
+        "id": "waiting",
+        "situation": "The round was fired five minutes ago. The mucking crew says the dust looks like it has settled and asks to go in so they can start loading.",
+        "choices": [
+          {
+            "id": "wait",
+            "text": "Keep everyone out until the waiting time and ventilation conditions in the procedure are met and the face is inspected",
+            "rating": "best",
+            "feedback": "Right. Fumes can be toxic even when the air looks clear. Re-entry follows the procedure, not appearances.",
+            "next": "inspection"
+          },
+          {
+            "id": "quick",
+            "text": "Let one person go in with a dust mask to look",
+            "rating": "unsafe",
+            "feedback": "A dust mask does not protect against blasting fumes. Nobody goes in until the area is declared safe.",
+            "lessonId": "core-ventilation--3"
+          },
+          {
+            "id": "go",
+            "text": "Let them in; the dust has settled",
+            "rating": "unsafe",
+            "feedback": "Settled dust does not mean fumes are cleared or misfires checked.",
+            "lessonId": "sv-supervising-blasting--3"
+          }
+        ]
+      },
+      {
+        "id": "inspection",
+        "situation": "After the waiting time, the blaster inspects the face and reports that one hole in the lifters may not have fired.",
+        "choices": [
+          {
+            "id": "barricade",
+            "text": "Barricade the area, keep everyone away, and let the blaster deal with it by the misfire procedure",
+            "rating": "best",
+            "feedback": "Right. Misfires are dealt with only by the authorised person, using the procedure.",
+            "next": "guards"
+          },
+          {
+            "id": "muck-around",
+            "text": "Let mucking start on the other side of the face",
+            "rating": "unsafe",
+            "feedback": "Mucking near a possible misfire can set it off. Nobody works there until it is dealt with.",
+            "lessonId": "se-charging-and-blasting--3"
+          },
+          {
+            "id": "drill-out",
+            "text": "Ask the jumbo operator to drill it out",
+            "rating": "unsafe",
+            "feedback": "Never drill into a misfired hole.",
+            "lessonId": "se-charging-and-blasting--3"
+          }
+        ]
+      },
+      {
+        "id": "guards",
+        "situation": "The misfire has been made safe and the blaster gives the all-clear. Guards are still at the entrances.",
+        "choices": [
+          {
+            "id": "standdown",
+            "text": "Stand the guards down, brief the mucking crew about the misfire and the face, then let them in",
+            "rating": "best",
+            "feedback": "Right. Guards stand down after the all-clear, and the next crew knows what happened.",
+            "next": "done"
+          },
+          {
+            "id": "silent",
+            "text": "Stand the guards down and let the crew in without a briefing",
+            "rating": "acceptable",
+            "feedback": "Safe now, but the crew should know there was a misfire, in case of any remains in the muck.",
+            "next": "done"
+          }
+        ]
+      },
+      {
+        "id": "done",
+        "situation": "Mucking starts.",
+        "choices": [],
+        "outcome": "Re-entry followed the procedure: wait, inspect, deal with the misfire, all-clear, brief."
+      }
+    ]
+  },
+  {
+    "draft": true,
+    "id": "pressure-before-shift-end",
+    "title": "Pressure to finish the round before shift end",
+    "area": "drill-and-blast",
+    "moduleId": "sv-shift-handover",
+    "summary": "It is late in the shift and the round is behind schedule.",
+    "start": "late",
+    "sources": [
+      "S2 MIN/N1211 PC6, PC7, PC20"
+    ],
+    "nodes": [
+      {
+        "id": "late",
+        "situation": "Forty minutes before shift end, the face has been mucked but no sprayed concrete is on yet. The crew suggests drilling the next round now and spraying \"first thing next shift\".",
+        "choices": [
+          {
+            "id": "support",
+            "text": "Install the support the class requires first; drilling waits",
+            "rating": "best",
+            "feedback": "Right. Nobody works under unsupported ground, and support is never skipped to save time.",
+            "next": "handover"
+          },
+          {
+            "id": "drill",
+            "text": "Drill now; the jumbo cab protects the operator",
+            "rating": "unsafe",
+            "feedback": "Working under unsupported ground to save time is how falls of ground injure people.",
+            "lessonId": "core-site-induction--4"
+          }
+        ]
+      },
+      {
+        "id": "handover",
+        "situation": "The sprayed concrete is on, but the bolting is only half done when the shift ends. Your relief has arrived.",
+        "choices": [
+          {
+            "id": "faceto",
+            "text": "Walk the face with your relief: explain the bolting still needed, the ground and any open permits",
+            "rating": "best",
+            "feedback": "Right. A face-to-face handover at the workplace passes on what needs attention.",
+            "next": "done"
+          },
+          {
+            "id": "note",
+            "text": "Leave a note in the shift report and go",
+            "rating": "poor",
+            "feedback": "Written reports matter, but unfinished support must be handed over face to face.",
+            "next": "done"
+          },
+          {
+            "id": "leave",
+            "text": "Leave before your relief has taken over; they will work it out",
+            "rating": "unsafe",
+            "feedback": "You stay in charge until relieved by a competent person who has taken over.",
+            "lessonId": "sv-shift-handover--1"
+          }
+        ]
+      },
+      {
+        "id": "done",
+        "situation": "The next shift finishes the bolting before drilling.",
+        "choices": [],
+        "outcome": "Support came before production, and the handover passed on everything that needed attention."
+      }
+    ]
+  },
+  {
+    "draft": true,
+    "id": "ground-worse-than-expected",
+    "title": "Ground worse than expected at the face",
+    "area": "natm-support",
+    "moduleId": "sv-overseeing-excavation-and-support",
+    "summary": "After mucking, the face looks very different from the last few rounds.",
+    "start": "face",
+    "sources": [
+      "S2 MIN/N1211 PC20, PC21",
+      "S14 Module 3"
+    ],
+    "nodes": [
+      {
+        "id": "face",
+        "situation": "The rock at the face is much more broken than the support class assumes, with clay in the joints and small pieces falling from the crown.",
+        "modelId": "tunnel-cross-section",
+        "choices": [
+          {
+            "id": "stop",
+            "text": "Pull people back under supported ground and call the engineer to confirm the support class",
+            "rating": "best",
+            "feedback": "Right. Changed ground may need a heavier support class; the engineer decides.",
+            "next": "engineer"
+          },
+          {
+            "id": "continue",
+            "text": "Install the planned support and carry on, it is only a bad patch",
+            "rating": "poor",
+            "feedback": "Lighter support than the ground needs can fail. Stop and get the class confirmed.",
+            "next": "engineer"
+          },
+          {
+            "id": "scale",
+            "text": "Send someone in quickly to scale the crown by hand",
+            "rating": "unsafe",
+            "feedback": "Scaling under falling ground by hand puts a person directly under the hazard. Use the right method from a safe position.",
+            "lessonId": "core-site-induction--4"
+          }
+        ]
+      },
+      {
+        "id": "engineer",
+        "situation": "The engineer changes to a heavier support class: an immediate sealing layer of sprayed concrete, then girders and closer bolts, with a shorter next round.",
+        "choices": [
+          {
+            "id": "brief",
+            "text": "Brief the crew on the new class, arrange the extra materials, and record the change",
+            "rating": "best",
+            "feedback": "Right. Everyone knows the new class, the materials are there, and the change is recorded.",
+            "next": "done"
+          },
+          {
+            "id": "quiet",
+            "text": "Get on with it; explain the change later",
+            "rating": "acceptable",
+            "feedback": "The work gets done, but the crew should understand why the class changed before they start.",
+            "next": "done"
+          }
+        ]
+      },
+      {
+        "id": "done",
+        "situation": "The heavier support is installed.",
+        "choices": [],
+        "outcome": "People were kept out of danger, the engineer decided the support, and the change was briefed and recorded."
+      }
+    ]
+  },
+  {
+    "draft": true,
+    "id": "monitoring-trigger",
+    "title": "Monitoring readings approaching a trigger level",
+    "area": "natm-support",
+    "moduleId": "se-monitoring",
+    "summary": "You are the site engineer reviewing the morning convergence readings.",
+    "start": "readings",
+    "sources": [
+      "S14 Module 4"
+    ],
+    "nodes": [
+      {
+        "id": "readings",
+        "situation": "Convergence at one section has passed the first trigger level, and the rate of movement has doubled since yesterday.",
+        "choices": [
+          {
+            "id": "review",
+            "text": "Follow the plan for the first level: increase reading frequency, inspect the section, inform the designer",
+            "rating": "best",
+            "feedback": "Right. Each trigger level has agreed actions; an accelerating trend needs attention.",
+            "next": "second"
+          },
+          {
+            "id": "wait",
+            "text": "Wait for tomorrow’s reading to see if it settles",
+            "rating": "poor",
+            "feedback": "Waiting a day when the rate is increasing loses the early warning monitoring gives you.",
+            "next": "second"
+          }
+        ]
+      },
+      {
+        "id": "second",
+        "situation": "Readings taken every few hours show the movement continuing. The second trigger level is reached at noon. Cracks are reported in the sprayed concrete at that section.",
+        "choices": [
+          {
+            "id": "contingency",
+            "text": "Put the pre-agreed contingency measures in place, keep people away from the cracked section, inform the designer and client",
+            "rating": "best",
+            "feedback": "Right. The second level means contingency measures and keeping people safe.",
+            "next": "done"
+          },
+          {
+            "id": "spray",
+            "text": "Spray more concrete over the cracks so they cannot be seen",
+            "rating": "unsafe",
+            "feedback": "Covering cracks hides the warning. Act on the trigger level and keep people away.",
+            "lessonId": "se-monitoring--3"
+          },
+          {
+            "id": "continue",
+            "text": "Keep excavating at full rate to get past the section quickly",
+            "rating": "unsafe",
+            "feedback": "Pushing on while movement accelerates can lead to collapse. Follow the agreed response.",
+            "lessonId": "se-monitoring--3"
+          }
+        ]
+      },
+      {
+        "id": "done",
+        "situation": "The movement slows after the contingency measures.",
+        "choices": [],
+        "outcome": "You acted on each trigger level as agreed and watched the trend, not only the value."
+      }
+    ]
+  },
+  {
+    "draft": true,
+    "id": "water-during-probe-drilling",
+    "title": "Water found during probe drilling",
+    "area": "groundwater",
+    "moduleId": "core-groundwater",
+    "summary": "A probe hole is being drilled ahead of the face.",
+    "start": "probe",
+    "sources": [
+      "S1 MIN/N1702 PC7",
+      "S6 BS 6164 (referred to)"
+    ],
+    "nodes": [
+      {
+        "id": "probe",
+        "situation": "At the end of a probe hole, water starts jetting out under pressure. It is clear for now.",
+        "modelId": "drill-jumbo",
+        "choices": [
+          {
+            "id": "stop",
+            "text": "Stop drilling, warn the crew, move away from the jet, and report to the supervisor at once",
+            "rating": "best",
+            "feedback": "Right: stop, warn, move away, report.",
+            "next": "muddy"
+          },
+          {
+            "id": "plug",
+            "text": "Hammer a wooden plug into the hole to stop the water",
+            "rating": "unsafe",
+            "feedback": "Plugging a pressurised inflow is a trained task with the right equipment, following the procedure.",
+            "lessonId": "core-groundwater--2"
+          },
+          {
+            "id": "continue",
+            "text": "Keep drilling to see how much water there is",
+            "rating": "unsafe",
+            "feedback": "Drilling on can increase the inflow. Stop and report.",
+            "lessonId": "core-groundwater--2"
+          }
+        ]
+      },
+      {
+        "id": "muddy",
+        "situation": "While waiting for the supervisor, the water turns muddy and the flow increases.",
+        "choices": [
+          {
+            "id": "withdraw",
+            "text": "Withdraw everyone from the face area and tell the supervisor the water has changed",
+            "rating": "best",
+            "feedback": "Right. Muddy water may mean the ground is washing out; withdraw and report the change.",
+            "next": "done"
+          },
+          {
+            "id": "watch",
+            "text": "Stay close to watch it carefully",
+            "rating": "poor",
+            "feedback": "Watching from close by puts you at risk if the face runs. Move back to a safe place.",
+            "next": "done"
+          }
+        ]
+      },
+      {
+        "id": "done",
+        "situation": "The engineer arranges grouting before the face advances.",
+        "choices": [],
+        "outcome": "You treated the change as a warning and kept people out of danger."
+      }
+    ]
+  },
+  {
+    "draft": true,
+    "id": "rising-water-invert",
+    "title": "Rising water in the invert",
+    "area": "groundwater",
+    "moduleId": "core-groundwater",
+    "summary": "At the start of the shift you find more water than usual in the tunnel floor.",
+    "start": "sump",
+    "sources": [
+      "S1 MIN/N1702 PC7"
+    ],
+    "nodes": [
+      {
+        "id": "sump",
+        "situation": "Water is over the invert near the face and the sump pump is running all the time. Last shift it was dry.",
+        "choices": [
+          {
+            "id": "report",
+            "text": "Report it to the supervisor and check where the water is coming from, from a safe place",
+            "rating": "best",
+            "feedback": "Right. A change from dry to wet is a warning sign; find the source and report.",
+            "next": "cable"
+          },
+          {
+            "id": "pump",
+            "text": "Start a second pump and carry on as normal",
+            "rating": "acceptable",
+            "feedback": "Pumping helps, but the change must be reported and the source found.",
+            "next": "cable"
+          }
+        ]
+      },
+      {
+        "id": "cable",
+        "situation": "You notice a power cable lying in the water near the sump.",
+        "choices": [
+          {
+            "id": "keepaway",
+            "text": "Keep people and plant away and get an electrician to make it safe and hang it properly",
+            "rating": "best",
+            "feedback": "Right. A cable in water is an electrical hazard; only an authorised electrician deals with it.",
+            "next": "done"
+          },
+          {
+            "id": "lift",
+            "text": "Lift the cable out of the water yourself",
+            "rating": "unsafe",
+            "feedback": "Handling a cable in water can cause electric shock. Keep away and get an electrician.",
+            "lessonId": "core-site-induction--6"
+          }
+        ]
+      },
+      {
+        "id": "done",
+        "situation": "The cable is made safe and the source of the water is investigated.",
+        "choices": [],
+        "outcome": "You treated the water as a warning, and kept away from the electrical hazard."
+      }
+    ]
+  },
+  {
+    "draft": true,
+    "id": "ventilation-problem",
+    "title": "Ventilation problem at the face",
+    "area": "ventilation",
+    "moduleId": "core-ventilation",
+    "summary": "During mucking, the air at the face starts to feel different.",
+    "start": "air",
+    "sources": [
+      "S6 BS 6164 (referred to)",
+      "S1 MIN/N1702 PC12, PC14"
+    ],
+    "nodes": [
+      {
+        "id": "air",
+        "situation": "The air at the face feels hot and stale, and diesel fumes are hanging. Walking back, you see the ventilation duct has been torn by a truck.",
+        "choices": [
+          {
+            "id": "report",
+            "text": "Tell the supervisor, stop diesel plant at the face as the procedure says, and get the duct repaired",
+            "rating": "best",
+            "feedback": "Right. Without the duct, fresh air is not reaching the face; stop the source of fumes and fix the duct.",
+            "next": "detector"
+          },
+          {
+            "id": "continue",
+            "text": "Carry on mucking; the shift is nearly over",
+            "rating": "poor",
+            "feedback": "Working on in poor air harms everyone at the face. Report it and stop the plant.",
+            "next": "detector"
+          }
+        ]
+      },
+      {
+        "id": "detector",
+        "situation": "A worker’s personal gas detector starts to alarm.",
+        "choices": [
+          {
+            "id": "evacuate",
+            "text": "Follow the gas alarm procedure: stop work, move everyone towards fresh air, report",
+            "rating": "best",
+            "feedback": "Right. Treat every alarm as real and move to fresh air.",
+            "next": "done"
+          },
+          {
+            "id": "reset",
+            "text": "Reset the detector; it is probably faulty",
+            "rating": "unsafe",
+            "feedback": "Never ignore or reset a gas alarm without following the procedure.",
+            "lessonId": "core-site-induction--5"
+          }
+        ]
+      },
+      {
+        "id": "done",
+        "situation": "The duct is repaired and the air is checked before work restarts.",
+        "choices": [],
+        "outcome": "You restored the air supply and treated the alarm as real."
+      }
+    ]
+  },
+  {
+    "draft": true,
+    "id": "fire-on-machine",
+    "title": "Fire on a machine",
+    "area": "emergencies",
+    "moduleId": "core-emergency-response",
+    "summary": "You are working near the loader when you see flames.",
+    "start": "flames",
+    "sources": [
+      "S1 MIN/N1702 PC3, PC7"
+    ],
+    "nodes": [
+      {
+        "id": "flames",
+        "situation": "Small flames appear near the engine of a loader. The operator has jumped out. Smoke is starting to build.",
+        "modelId": "wheel-loader",
+        "choices": [
+          {
+            "id": "alarm",
+            "text": "Raise the alarm first, then use the right extinguisher only if it is still small and your escape is behind you",
+            "rating": "best",
+            "feedback": "Right. Alarm first; fight only a small fire with the right extinguisher and a clear way out.",
+            "next": "smoke"
+          },
+          {
+            "id": "fight",
+            "text": "Fight the fire straight away with whatever extinguisher is closest",
+            "rating": "poor",
+            "feedback": "Raise the alarm first, and the wrong extinguisher can make a fire worse.",
+            "next": "smoke"
+          },
+          {
+            "id": "water",
+            "text": "Throw water from the hose on the burning fuel and hydraulics",
+            "rating": "unsafe",
+            "feedback": "Water can spread a fuel or oil fire. Use the right extinguisher type, or get out.",
+            "lessonId": "core-site-induction--6"
+          }
+        ]
+      },
+      {
+        "id": "smoke",
+        "situation": "The fire grows and smoke fills the tunnel towards the face side.",
+        "choices": [
+          {
+            "id": "escape",
+            "text": "Put on your self-rescuer and escape away from the smoke along the route in the emergency plan",
+            "rating": "best",
+            "feedback": "Right: self-rescuer on, escape route away from the smoke.",
+            "next": "assembly"
+          },
+          {
+            "id": "tools",
+            "text": "Go back to the face to get your tools",
+            "rating": "unsafe",
+            "feedback": "Never go back into smoke for belongings.",
+            "lessonId": "core-emergency-response--2"
+          }
+        ]
+      },
+      {
+        "id": "assembly",
+        "situation": "You reach fresh air near the portal.",
+        "choices": [
+          {
+            "id": "report",
+            "text": "Go to the assembly point and report to be counted",
+            "rating": "best",
+            "feedback": "Right. The headcount shows whether anyone is missing.",
+            "next": "done"
+          },
+          {
+            "id": "home",
+            "text": "Go home; you are safe",
+            "rating": "poor",
+            "feedback": "If you are not counted, rescuers may go looking for you.",
+            "next": "done"
+          }
+        ]
+      },
+      {
+        "id": "done",
+        "situation": "Everyone is accounted for.",
+        "choices": [],
+        "outcome": "Alarm, safe escape and the headcount worked."
+      }
+    ]
+  },
+  {
+    "draft": true,
+    "id": "injured-worker",
+    "title": "Injured worker at the face",
+    "area": "emergencies",
+    "moduleId": "sv-incidents-and-accidents",
+    "summary": "You are the shift supervisor when an injury is reported at the face.",
+    "start": "call",
+    "sources": [
+      "S2 MIN/N1212 PC4",
+      "S12"
+    ],
+    "nodes": [
+      {
+        "id": "call",
+        "situation": "A worker shouts that a colleague has been hit by a falling rock near the face and is lying on the ground.",
+        "choices": [
+          {
+            "id": "assess",
+            "text": "Go to the scene, but first check it is safe to approach: is more rock falling?",
+            "rating": "best",
+            "feedback": "Right. Do not become a second casualty.",
+            "next": "scene"
+          },
+          {
+            "id": "run",
+            "text": "Run straight in to pull the person out",
+            "rating": "unsafe",
+            "feedback": "Running under falling ground can add a second casualty. Check the scene is safe first.",
+            "lessonId": "sv-incidents-and-accidents--1"
+          }
+        ]
+      },
+      {
+        "id": "scene",
+        "situation": "The person is lying just inside supported ground. Small pieces are still falling at the face beyond the support.",
+        "choices": [
+          {
+            "id": "firstaid",
+            "text": "Raise the alarm, call first aid and the emergency team, stop plant nearby, and give first aid from the supported side",
+            "rating": "best",
+            "feedback": "Right: alarm, help, make safe, first aid from a safe position.",
+            "next": "after"
+          },
+          {
+            "id": "move",
+            "text": "Pull them further back immediately before checking their injuries",
+            "rating": "acceptable",
+            "feedback": "Moving them away from danger can be right, but call for help first and move them carefully: injuries may be serious.",
+            "next": "after"
+          }
+        ]
+      },
+      {
+        "id": "after",
+        "situation": "The injured worker has been taken out by the emergency team. The crew wants to clear the rock and start working again.",
+        "choices": [
+          {
+            "id": "preserve",
+            "text": "Keep the scene as it is, report to your manager, and start the investigation",
+            "rating": "best",
+            "feedback": "Right. Preserving the scene and reporting lets the cause be found.",
+            "next": "done"
+          },
+          {
+            "id": "restart",
+            "text": "Clear up and restart the round to make up time",
+            "rating": "poor",
+            "feedback": "The cause has not been found; the same thing could happen again. Preserve, report, investigate.",
+            "next": "done"
+          }
+        ]
+      },
+      {
+        "id": "done",
+        "situation": "The investigation starts.",
+        "choices": [],
+        "outcome": "You kept yourself safe, got help quickly, and preserved the scene."
+      }
+    ]
+  }
+]

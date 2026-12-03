@@ -1,0 +1,704 @@
+{
+  "generatedBy": "@tunnelverse/assets-pipeline",
+  "models": [
+    {
+      "id": "drill-jumbo",
+      "title": "[PLACEHOLDER] Drill jumbo (2-boom)",
+      "description": "[PLACEHOLDER] Illustrative model built in code: realistic-looking, but not checked against a real machine. The 3D artist’s model will replace it.",
+      "category": "equipment",
+      "placeholder": true,
+      "parts": [
+        {
+          "node": "carrier",
+          "label": "Carrier",
+          "description": "[PLACEHOLDER] Description to be written by the content engineer."
+        },
+        {
+          "node": "cab",
+          "label": "Operator cab",
+          "description": "[PLACEHOLDER] Description to be written by the content engineer."
+        },
+        {
+          "node": "boom-left",
+          "label": "Left boom",
+          "description": "[PLACEHOLDER] Description to be written by the content engineer."
+        },
+        {
+          "node": "boom-right",
+          "label": "Right boom",
+          "description": "[PLACEHOLDER] Description to be written by the content engineer."
+        },
+        {
+          "node": "feed-left",
+          "label": "Left feed",
+          "description": "[PLACEHOLDER] Description to be written by the content engineer."
+        },
+        {
+          "node": "feed-right",
+          "label": "Right feed",
+          "description": "[PLACEHOLDER] Description to be written by the content engineer."
+        },
+        {
+          "node": "rock-drill-left",
+          "label": "Left rock drill",
+          "description": "[PLACEHOLDER] Description to be written by the content engineer."
+        },
+        {
+          "node": "rock-drill-right",
+          "label": "Right rock drill",
+          "description": "[PLACEHOLDER] Description to be written by the content engineer."
+        },
+        {
+          "node": "stabilizers",
+          "label": "Stabiliser jacks",
+          "description": "[PLACEHOLDER] Description to be written by the content engineer."
+        },
+        {
+          "node": "cable-reel",
+          "label": "Cable reel",
+          "description": "[PLACEHOLDER] Description to be written by the content engineer."
+        },
+        {
+          "node": "wheels",
+          "label": "Wheels",
+          "description": "[PLACEHOLDER] Description to be written by the content engineer."
+        }
+      ],
+      "animations": [
+        {
+          "name": "boom-raise",
+          "label": "Boom movement",
+          "steps": [
+            {
+              "time": 0,
+              "label": "[PLACEHOLDER] Step 1"
+            },
+            {
+              "time": 1.5,
+              "label": "[PLACEHOLDER] Step 2"
+            },
+            {
+              "time": 3,
+              "label": "[PLACEHOLDER] Step 3"
+            }
+          ]
+        },
+        {
+          "name": "feed-advance",
+          "label": "Feed movement",
+          "steps": [
+            {
+              "time": 0,
+              "label": "[PLACEHOLDER] Step 1"
+            },
+            {
+              "time": 1,
+              "label": "[PLACEHOLDER] Step 2"
+            },
+            {
+              "time": 2.5,
+              "label": "[PLACEHOLDER] Step 3"
+            }
+          ]
+        }
+      ],
+      "versions": {
+        "full": {
+          "url": "/models/drill-jumbo/full.glb",
+          "bytes": 128320
+        },
+        "lite": {
+          "url": "/models/drill-jumbo/lite.glb",
+          "bytes": 85524
+        }
+      },
+      "fallback": {
+        "frames": [
+          "/models/drill-jumbo/fallback/00.jpg",
+          "/models/drill-jumbo/fallback/01.jpg",
+          "/models/drill-jumbo/fallback/02.jpg",
+          "/models/drill-jumbo/fallback/03.jpg",
+          "/models/drill-jumbo/fallback/04.jpg",
+          "/models/drill-jumbo/fallback/05.jpg",
+          "/models/drill-jumbo/fallback/06.jpg",
+          "/models/drill-jumbo/fallback/07.jpg"
+        ],
+        "width": 608,
+        "height": 380
+      }
+    },
+    {
+      "id": "drill-pattern",
+      "title": "[PLACEHOLDER] Drill pattern on a face",
+      "description": "[PLACEHOLDER] Illustrative model built in code. Hole positions show how a pattern is organised; they are not a drilling design. The 3D artist’s model will replace it.",
+      "category": "method",
+      "placeholder": true,
+      "parts": [
+        {
+          "node": "tunnel-face",
+          "label": "Tunnel face",
+          "description": "[PLACEHOLDER] Description to be written by the content engineer."
+        },
+        {
+          "node": "cut-holes",
+          "label": "Cut holes",
+          "description": "[PLACEHOLDER] Description to be written by the content engineer."
+        },
+        {
+          "node": "easer-holes",
+          "label": "Easer holes",
+          "description": "[PLACEHOLDER] Description to be written by the content engineer."
+        },
+        {
+          "node": "contour-holes",
+          "label": "Contour holes",
+          "description": "[PLACEHOLDER] Description to be written by the content engineer."
+        },
+        {
+          "node": "lifter-holes",
+          "label": "Lifter holes",
+          "description": "[PLACEHOLDER] Description to be written by the content engineer."
+        }
+      ],
+      "animations": [],
+      "versions": {
+        "full": {
+          "url": "/models/drill-pattern/full.glb",
+          "bytes": 147868
+        },
+        "lite": {
+          "url": "/models/drill-pattern/lite.glb",
+          "bytes": 62080
+        }
+      },
+      "fallback": {
+        "frames": [
+          "/models/drill-pattern/fallback/00.jpg",
+          "/models/drill-pattern/fallback/01.jpg",
+          "/models/drill-pattern/fallback/02.jpg",
+          "/models/drill-pattern/fallback/03.jpg",
+          "/models/drill-pattern/fallback/04.jpg",
+          "/models/drill-pattern/fallback/05.jpg",
+          "/models/drill-pattern/fallback/06.jpg",
+          "/models/drill-pattern/fallback/07.jpg"
+        ],
+        "width": 608,
+        "height": 380
+      }
+    },
+    {
+      "id": "natm-sequence",
+      "title": "[PLACEHOLDER] NATM sequence (top heading / bench / invert)",
+      "description": "[PLACEHOLDER] Illustrative model built in code: realistic-looking, but not checked against a real machine. The 3D artist’s model will replace it.",
+      "category": "method",
+      "placeholder": true,
+      "parts": [
+        {
+          "node": "rock-mass",
+          "label": "Rock mass",
+          "description": "[PLACEHOLDER] Description to be written by the content engineer."
+        },
+        {
+          "node": "top-heading",
+          "label": "Top heading",
+          "description": "[PLACEHOLDER] Description to be written by the content engineer."
+        },
+        {
+          "node": "bench",
+          "label": "Bench",
+          "description": "[PLACEHOLDER] Description to be written by the content engineer."
+        },
+        {
+          "node": "invert",
+          "label": "Invert",
+          "description": "[PLACEHOLDER] Description to be written by the content engineer."
+        }
+      ],
+      "animations": [
+        {
+          "name": "excavation-sequence",
+          "label": "Excavation sequence",
+          "steps": [
+            {
+              "time": 0,
+              "label": "[PLACEHOLDER] Step 1"
+            },
+            {
+              "time": 1,
+              "label": "[PLACEHOLDER] Step 2"
+            },
+            {
+              "time": 2,
+              "label": "[PLACEHOLDER] Step 3"
+            },
+            {
+              "time": 3,
+              "label": "[PLACEHOLDER] Step 4"
+            }
+          ]
+        }
+      ],
+      "versions": {
+        "full": {
+          "url": "/models/natm-sequence/full.glb",
+          "bytes": 16784
+        },
+        "lite": {
+          "url": "/models/natm-sequence/lite.glb",
+          "bytes": 15932
+        }
+      },
+      "fallback": {
+        "frames": [
+          "/models/natm-sequence/fallback/00.jpg",
+          "/models/natm-sequence/fallback/01.jpg",
+          "/models/natm-sequence/fallback/02.jpg",
+          "/models/natm-sequence/fallback/03.jpg",
+          "/models/natm-sequence/fallback/04.jpg",
+          "/models/natm-sequence/fallback/05.jpg",
+          "/models/natm-sequence/fallback/06.jpg",
+          "/models/natm-sequence/fallback/07.jpg"
+        ],
+        "width": 608,
+        "height": 380
+      }
+    },
+    {
+      "id": "rock-bolter",
+      "title": "[PLACEHOLDER] Rock bolter",
+      "description": "[PLACEHOLDER] Illustrative model built in code: realistic-looking, but not checked against a real machine. The 3D artist’s model will replace it.",
+      "category": "equipment",
+      "placeholder": true,
+      "parts": [
+        {
+          "node": "carrier",
+          "label": "Carrier",
+          "description": "[PLACEHOLDER] Description to be written by the content engineer."
+        },
+        {
+          "node": "cab",
+          "label": "Operator cab",
+          "description": "[PLACEHOLDER] Description to be written by the content engineer."
+        },
+        {
+          "node": "boom",
+          "label": "Boom",
+          "description": "[PLACEHOLDER] Description to be written by the content engineer."
+        },
+        {
+          "node": "bolting-head",
+          "label": "Bolting head",
+          "description": "[PLACEHOLDER] Description to be written by the content engineer."
+        },
+        {
+          "node": "bolt-feed",
+          "label": "Bolt feed",
+          "description": "[PLACEHOLDER] Description to be written by the content engineer."
+        },
+        {
+          "node": "bolt-magazine",
+          "label": "Bolt magazine",
+          "description": "[PLACEHOLDER] Description to be written by the content engineer."
+        },
+        {
+          "node": "wheels",
+          "label": "Wheels",
+          "description": "[PLACEHOLDER] Description to be written by the content engineer."
+        }
+      ],
+      "animations": [
+        {
+          "name": "bolting",
+          "label": "Bolting movement",
+          "steps": [
+            {
+              "time": 0,
+              "label": "[PLACEHOLDER] Step 1"
+            },
+            {
+              "time": 1.5,
+              "label": "[PLACEHOLDER] Step 2"
+            },
+            {
+              "time": 3,
+              "label": "[PLACEHOLDER] Step 3"
+            }
+          ]
+        }
+      ],
+      "versions": {
+        "full": {
+          "url": "/models/rock-bolter/full.glb",
+          "bytes": 88956
+        },
+        "lite": {
+          "url": "/models/rock-bolter/lite.glb",
+          "bytes": 59208
+        }
+      },
+      "fallback": {
+        "frames": [
+          "/models/rock-bolter/fallback/00.jpg",
+          "/models/rock-bolter/fallback/01.jpg",
+          "/models/rock-bolter/fallback/02.jpg",
+          "/models/rock-bolter/fallback/03.jpg",
+          "/models/rock-bolter/fallback/04.jpg",
+          "/models/rock-bolter/fallback/05.jpg",
+          "/models/rock-bolter/fallback/06.jpg",
+          "/models/rock-bolter/fallback/07.jpg"
+        ],
+        "width": 608,
+        "height": 380
+      }
+    },
+    {
+      "id": "shotcrete-sprayer",
+      "title": "[PLACEHOLDER] Shotcrete sprayer",
+      "description": "[PLACEHOLDER] Illustrative model built in code: realistic-looking, but not checked against a real machine. The 3D artist’s model will replace it.",
+      "category": "equipment",
+      "placeholder": true,
+      "parts": [
+        {
+          "node": "carrier",
+          "label": "Carrier",
+          "description": "[PLACEHOLDER] Description to be written by the content engineer."
+        },
+        {
+          "node": "cab",
+          "label": "Operator cab",
+          "description": "[PLACEHOLDER] Description to be written by the content engineer."
+        },
+        {
+          "node": "pump-unit",
+          "label": "Pump unit",
+          "description": "[PLACEHOLDER] Description to be written by the content engineer."
+        },
+        {
+          "node": "boom",
+          "label": "Spray boom",
+          "description": "[PLACEHOLDER] Description to be written by the content engineer."
+        },
+        {
+          "node": "boom-extension",
+          "label": "Boom extension",
+          "description": "[PLACEHOLDER] Description to be written by the content engineer."
+        },
+        {
+          "node": "nozzle",
+          "label": "Nozzle",
+          "description": "[PLACEHOLDER] Description to be written by the content engineer."
+        },
+        {
+          "node": "wheels",
+          "label": "Wheels",
+          "description": "[PLACEHOLDER] Description to be written by the content engineer."
+        }
+      ],
+      "animations": [
+        {
+          "name": "boom-sweep",
+          "label": "Boom movement",
+          "steps": [
+            {
+              "time": 0,
+              "label": "[PLACEHOLDER] Step 1"
+            },
+            {
+              "time": 1,
+              "label": "[PLACEHOLDER] Step 2"
+            },
+            {
+              "time": 2,
+              "label": "[PLACEHOLDER] Step 3"
+            },
+            {
+              "time": 3,
+              "label": "[PLACEHOLDER] Step 4"
+            }
+          ]
+        }
+      ],
+      "versions": {
+        "full": {
+          "url": "/models/shotcrete-sprayer/full.glb",
+          "bytes": 87332
+        },
+        "lite": {
+          "url": "/models/shotcrete-sprayer/lite.glb",
+          "bytes": 58540
+        }
+      },
+      "fallback": {
+        "frames": [
+          "/models/shotcrete-sprayer/fallback/00.jpg",
+          "/models/shotcrete-sprayer/fallback/01.jpg",
+          "/models/shotcrete-sprayer/fallback/02.jpg",
+          "/models/shotcrete-sprayer/fallback/03.jpg",
+          "/models/shotcrete-sprayer/fallback/04.jpg",
+          "/models/shotcrete-sprayer/fallback/05.jpg",
+          "/models/shotcrete-sprayer/fallback/06.jpg",
+          "/models/shotcrete-sprayer/fallback/07.jpg"
+        ],
+        "width": 608,
+        "height": 380
+      }
+    },
+    {
+      "id": "tbm-epb",
+      "title": "[PLACEHOLDER] TBM (EPB) with segment erector",
+      "description": "[PLACEHOLDER] Illustrative model built in code: realistic-looking, but not checked against a real machine. The 3D artist’s model will replace it.",
+      "category": "equipment",
+      "placeholder": true,
+      "parts": [
+        {
+          "node": "cutterhead",
+          "label": "Cutterhead",
+          "description": "[PLACEHOLDER] Description to be written by the content engineer."
+        },
+        {
+          "node": "pressure-bulkhead",
+          "label": "Pressure bulkhead",
+          "description": "[PLACEHOLDER] Description to be written by the content engineer."
+        },
+        {
+          "node": "shield",
+          "label": "Shield",
+          "description": "[PLACEHOLDER] Description to be written by the content engineer."
+        },
+        {
+          "node": "thrust-cylinders",
+          "label": "Thrust cylinders",
+          "description": "[PLACEHOLDER] Description to be written by the content engineer."
+        },
+        {
+          "node": "screw-conveyor",
+          "label": "Screw conveyor",
+          "description": "[PLACEHOLDER] Description to be written by the content engineer."
+        },
+        {
+          "node": "segment-erector",
+          "label": "Segment erector",
+          "description": "[PLACEHOLDER] Description to be written by the content engineer."
+        },
+        {
+          "node": "segment-rings",
+          "label": "Segment rings",
+          "description": "[PLACEHOLDER] Description to be written by the content engineer."
+        },
+        {
+          "node": "backup-gantry",
+          "label": "Back-up gantry",
+          "description": "[PLACEHOLDER] Description to be written by the content engineer."
+        }
+      ],
+      "animations": [
+        {
+          "name": "cutterhead-rotate",
+          "label": "Cutterhead rotation",
+          "steps": [
+            {
+              "time": 0,
+              "label": "[PLACEHOLDER] Step 1"
+            },
+            {
+              "time": 1,
+              "label": "[PLACEHOLDER] Step 2"
+            },
+            {
+              "time": 2,
+              "label": "[PLACEHOLDER] Step 3"
+            },
+            {
+              "time": 3,
+              "label": "[PLACEHOLDER] Step 4"
+            }
+          ]
+        },
+        {
+          "name": "segment-placement",
+          "label": "Segment placement",
+          "steps": [
+            {
+              "time": 0,
+              "label": "[PLACEHOLDER] Step 1"
+            },
+            {
+              "time": 1.5,
+              "label": "[PLACEHOLDER] Step 2"
+            },
+            {
+              "time": 3,
+              "label": "[PLACEHOLDER] Step 3"
+            }
+          ]
+        }
+      ],
+      "versions": {
+        "full": {
+          "url": "/models/tbm-epb/full.glb",
+          "bytes": 123816
+        },
+        "lite": {
+          "url": "/models/tbm-epb/lite.glb",
+          "bytes": 83496
+        }
+      },
+      "fallback": {
+        "frames": [
+          "/models/tbm-epb/fallback/00.jpg",
+          "/models/tbm-epb/fallback/01.jpg",
+          "/models/tbm-epb/fallback/02.jpg",
+          "/models/tbm-epb/fallback/03.jpg",
+          "/models/tbm-epb/fallback/04.jpg",
+          "/models/tbm-epb/fallback/05.jpg",
+          "/models/tbm-epb/fallback/06.jpg",
+          "/models/tbm-epb/fallback/07.jpg"
+        ],
+        "width": 608,
+        "height": 380
+      }
+    },
+    {
+      "id": "tunnel-cross-section",
+      "title": "[PLACEHOLDER] Tunnel cross-section with support",
+      "description": "[PLACEHOLDER] Illustrative model built in code: realistic-looking, but not checked against a real machine. The 3D artist’s model will replace it.",
+      "category": "support",
+      "placeholder": true,
+      "parts": [
+        {
+          "node": "rock-mass",
+          "label": "Rock mass",
+          "description": "[PLACEHOLDER] Description to be written by the content engineer."
+        },
+        {
+          "node": "shotcrete-lining",
+          "label": "Shotcrete lining",
+          "description": "[PLACEHOLDER] Description to be written by the content engineer."
+        },
+        {
+          "node": "rock-bolts",
+          "label": "Rock bolts",
+          "description": "[PLACEHOLDER] Description to be written by the content engineer."
+        },
+        {
+          "node": "lattice-girder",
+          "label": "Lattice girders",
+          "description": "[PLACEHOLDER] Description to be written by the content engineer."
+        },
+        {
+          "node": "invert",
+          "label": "Invert",
+          "description": "[PLACEHOLDER] Description to be written by the content engineer."
+        },
+        {
+          "node": "drainage",
+          "label": "Drainage pipes",
+          "description": "[PLACEHOLDER] Description to be written by the content engineer."
+        }
+      ],
+      "animations": [],
+      "versions": {
+        "full": {
+          "url": "/models/tunnel-cross-section/full.glb",
+          "bytes": 77788
+        },
+        "lite": {
+          "url": "/models/tunnel-cross-section/lite.glb",
+          "bytes": 56440
+        }
+      },
+      "fallback": {
+        "frames": [
+          "/models/tunnel-cross-section/fallback/00.jpg",
+          "/models/tunnel-cross-section/fallback/01.jpg",
+          "/models/tunnel-cross-section/fallback/02.jpg",
+          "/models/tunnel-cross-section/fallback/03.jpg",
+          "/models/tunnel-cross-section/fallback/04.jpg",
+          "/models/tunnel-cross-section/fallback/05.jpg",
+          "/models/tunnel-cross-section/fallback/06.jpg",
+          "/models/tunnel-cross-section/fallback/07.jpg"
+        ],
+        "width": 608,
+        "height": 380
+      }
+    },
+    {
+      "id": "wheel-loader",
+      "title": "[PLACEHOLDER] Wheel loader",
+      "description": "[PLACEHOLDER] Illustrative model built in code: realistic-looking, but not checked against a real machine. The 3D artist’s model will replace it.",
+      "category": "equipment",
+      "placeholder": true,
+      "parts": [
+        {
+          "node": "body",
+          "label": "Body",
+          "description": "[PLACEHOLDER] Description to be written by the content engineer."
+        },
+        {
+          "node": "cab",
+          "label": "Operator cab",
+          "description": "[PLACEHOLDER] Description to be written by the content engineer."
+        },
+        {
+          "node": "lift-arm",
+          "label": "Lift arm",
+          "description": "[PLACEHOLDER] Description to be written by the content engineer."
+        },
+        {
+          "node": "bucket",
+          "label": "Bucket",
+          "description": "[PLACEHOLDER] Description to be written by the content engineer."
+        },
+        {
+          "node": "wheels",
+          "label": "Wheels",
+          "description": "[PLACEHOLDER] Description to be written by the content engineer."
+        }
+      ],
+      "animations": [
+        {
+          "name": "bucket-lift",
+          "label": "Bucket movement",
+          "steps": [
+            {
+              "time": 0,
+              "label": "[PLACEHOLDER] Step 1"
+            },
+            {
+              "time": 1.5,
+              "label": "[PLACEHOLDER] Step 2"
+            },
+            {
+              "time": 3,
+              "label": "[PLACEHOLDER] Step 3"
+            }
+          ]
+        }
+      ],
+      "versions": {
+        "full": {
+          "url": "/models/wheel-loader/full.glb",
+          "bytes": 77844
+        },
+        "lite": {
+          "url": "/models/wheel-loader/lite.glb",
+          "bytes": 48864
+        }
+      },
+      "fallback": {
+        "frames": [
+          "/models/wheel-loader/fallback/00.jpg",
+          "/models/wheel-loader/fallback/01.jpg",
+          "/models/wheel-loader/fallback/02.jpg",
+          "/models/wheel-loader/fallback/03.jpg",
+          "/models/wheel-loader/fallback/04.jpg",
+          "/models/wheel-loader/fallback/05.jpg",
+          "/models/wheel-loader/fallback/06.jpg",
+          "/models/wheel-loader/fallback/07.jpg"
+        ],
+        "width": 608,
+        "height": 380
+      }
+    }
+  ]
+}
